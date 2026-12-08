@@ -302,5 +302,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-027.png",
       "altText": "STELLAR Business Automation Series, Volume 3, Post 027: Your Employee's Hourly Wage Isn't the Cost of the Process. Measure the function, not merely the person performing it."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-028",
+    "preferredDate": "2027-02-12",
+    "text": "What is an hour of employee capacity worth to your business?\n\nI don't think the answer is simply the employee's hourly wage.\n\nImagine an intelligent system takes over an appropriate portion of predictable work and an employee gets five hours back each week.\n\nWhat happened?\n\nDid the business save five hours?\n\nMaybe.\n\nBut I think the more interesting question is:\n\nWhat happens to those five hours now?\n\nIf the employee simply fills them with different low-value administrative work, the operating model may not have changed very much.\n\nBut what if that capacity is redirected?\n\nMore customer attention.\n\nMore sales conversations.\n\nMore follow-up on opportunities.\n\nMore problem-solving.\n\nMore relationship building.\n\nMore attention to exceptions.\n\nMore time for work that had been delayed because routine responsibilities kept getting in the way.\n\nNow we're looking at capacity differently.\n\nThe value isn't simply:\n\n\"We automated five hours of work.\"\n\nThe value may be:\n\n\"We changed what five hours of our available workforce can be used for.\"\n\nThat's why I think capacity deserves its own place in the economics of automation.\n\nCost matters.\n\nBut so does allocation.\n\nWhere are your people spending their time today?\n\nWhich responsibilities require their judgment?\n\nWhich responsibilities benefit from relationships and personal attention?\n\nWhich responsibilities are predictable enough that an intelligent system might handle them appropriately?\n\nAnd if that work moved, what would your people do with the capacity that became available?\n\nI wouldn't automatically assign a dollar value to that answer.\n\nThe value depends on what the business actually does with the capacity.\n\nBut I would absolutely include it in the operating-model conversation.\n\nBecause automation doesn't only have the potential to change the cost of performing work.\n\nIt can change where human effort is applied.\n\nAnd sometimes the better question isn't:\n\n\"How many hours can we save?\"\n\nIt's:\n\n\"What could our business accomplish if we gave those hours back to our people?\"\n\n#BusinessAutomation #WorkforceStrategy #Productivity #BusinessOperations #BusinessStrategy",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-028.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-028.png",
+      "altText": "STELLAR Business Automation Series, Volume 3, Post 028: What Is an Hour of Employee Capacity Worth to Your Business? Cost matters. But so does allocation."
+    }
   }
 ];
