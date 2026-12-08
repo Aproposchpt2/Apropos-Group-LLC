@@ -335,5 +335,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-030.png",
       "altText": "STELLAR Business Automation Series, Volume 3, Post 030: Before You Add Headcount, Understand the Capacity You Already Have. Maybe the answer is yes. But now it's an informed yes."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-031",
+    "preferredDate": "2027-02-19",
+    "text": "If we're going to compare a traditional operating model with an intelligent one, we have to be honest about both sides of the equation.\n\nAutomation isn't free.\n\nAnd the cost of an intelligent operating model isn't necessarily just the monthly price of some software.\n\nThink about the whole model.\n\nThere may be implementation costs.\n\nSystem costs.\n\nUsage costs.\n\nSupporting software or infrastructure.\n\nOngoing maintenance.\n\nAnd human labor may still remain part of the function.\n\nThat's important.\n\nIf people continue handling exceptions, relationships, approvals, complex decisions or other responsibilities, that human involvement belongs in the alternative operating model too.\n\nSo I wouldn't compare:\n\nTOTAL CURRENT OPERATING COST\n\nagainst:\n\nMONTHLY SOFTWARE PRICE\n\nThose aren't equivalent.\n\nI'd compare:\n\nCURRENT OPERATING MODEL\n\nagainst:\n\nINTELLIGENT OPERATING MODEL\n\nWhole model against whole model.\n\nOn the current side, understand what it takes to perform the function today.\n\nOn the intelligent side, understand what the redesigned function would actually require.\n\nThen ask:\n\nWhat costs remain?\n\nWhat costs change?\n\nWhat new costs are introduced?\n\nWhat human responsibilities remain?\n\nWhat technology becomes necessary?\n\nWhat operating capacity could change?\n\nWhat coverage could change?\n\nAnd what business outcome are we actually trying to improve?\n\nNow the comparison becomes useful.\n\nI think this discipline matters because it's easy to make almost any automation project look attractive when we compare the full cost of today's process against only one small piece of tomorrow's.\n\nThat's not the business case I want.\n\nI want the honest one.\n\nSometimes the intelligent model may present a meaningful opportunity.\n\nSometimes the cost difference may be smaller than expected.\n\nAnd sometimes the current operating model might still make more sense.\n\nThat's okay.\n\nThe objective isn't to make automation win the comparison.\n\nThe objective is to determine which operating model makes better business sense.\n\nWhole model against whole model.\n\nThat's the comparison I'd want before making the technology decision.\n\n#BusinessAutomation #OperatingCosts #ROI #BusinessOperations #BusinessStrategy",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-031.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-031.png",
+      "altText": "STELLAR Business Automation Series, Volume 3, Post 031: What Should an Intelligent Operating Model Cost? Whole model against whole model."
+    }
   }
 ];
