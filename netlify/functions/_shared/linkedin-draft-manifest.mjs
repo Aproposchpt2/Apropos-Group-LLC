@@ -4,7 +4,6 @@
 // (ledger key below); published history is never touched.
 export const QUEUE_RESET = "reset/20261207-business-automation-series";
 // Schedule (owner, Dec 7): first post Tue Dec 8, then Mon/Wed/Fri at 11:00 AM PT.
-// Mon Dec 14 is held for Post 004 (not yet received); 005 is Wed Dec 16.
 // Every series post carries its owner-approved STELLAR Platinum graphic (Dec 7, 2026).
 export const DRAFTS = [
   {
@@ -38,6 +37,17 @@ export const DRAFTS = [
       "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-003.png",
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-003.png",
       "altText": "STELLAR Business Automation Series, Article 003: From AI Tools to Intelligent Business Systems. The technology matters. But the business should come first."
+    }
+  },
+  {
+    "key": "stellar-business-automation-series-004",
+    "preferredDate": "2026-12-14",
+    "text": "I've been thinking about how businesses measure the cost of repetitive work.\n\nUsually, we see the obvious cost:\n\nAn employee spends time doing the work.\n\nBut I think there's another cost that's much easier to overlook.\n\nWhat else could that employee have been doing?\n\nConsider the routine work happening every day in a business.\n\nEntering information.\n\nAnswering the same questions.\n\nRouting requests.\n\nUpdating records.\n\nSending routine notifications.\n\nFollowing up.\n\nChecking statuses.\n\nMoving information from one place to another.\n\nNone of those responsibilities necessarily looks significant on its own.\n\nBut repeat them every day, across multiple employees, and they become part of how the business uses its available capacity.\n\nThat's why I don't think the cost of a repetitive process should be measured only in dollars.\n\nIt should also be measured in attention.\n\nWhat work isn't getting enough attention because people are busy maintaining predictable processes?\n\nWhat customer needs more personal attention?\n\nWhat sales opportunity needs follow-up?\n\nWhat problem needs someone's judgment?\n\nWhat relationship needs to be developed?\n\nThat's where automation becomes a much more interesting business conversation.\n\nThe question isn't simply:\n\n\"Can we automate this task?\"\n\nIt's also:\n\n\"What could our people focus on if they didn't have to keep doing it manually?\"\n\nSometimes the greatest value of automation may not be the task it removes.\n\nIt may be the human capacity it gives back.\n\nWhat repetitive work is consuming capacity in your business today?\n\n#BusinessAutomation #BusinessOperations #Productivity #OperationalEfficiency #Leadership",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-004.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-004.png",
+      "altText": "STELLAR Business Automation Series, Article 004: The Hidden Cost of Repetitive Administrative Work. It may be the human capacity it gives back."
     }
   },
   {
