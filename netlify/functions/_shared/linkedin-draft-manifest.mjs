@@ -170,5 +170,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-015.png",
       "altText": "STELLAR Business Automation Series, Volume 2, Post 015: The Handoff May Be the Most Important Part of Automation. It's to involve people at the right point in the process."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-016",
+    "preferredDate": "2027-01-15",
+    "text": "Before you automate a business process, map the responsibility.\n\nI've become increasingly convinced that this step should come before choosing the technology.\n\nPick one recurring business responsibility.\n\nThen walk through it from beginning to end.\n\nStart with the trigger.\n\nWhat causes the work to begin?\n\nA customer calls.\n\nA lead submits a form.\n\nA resident reports a maintenance issue.\n\nA support request arrives.\n\nAn appointment is requested.\n\nThen ask:\n\nWhat information is needed?\n\nWhat needs to be understood before anything can happen?\n\nNext:\n\nWhat decisions need to be made?\n\nIs the decision predictable?\n\nDoes it follow established business rules?\n\nOr does it require human judgment?\n\nThen:\n\nWhat action happens next?\n\nDoes information need to be recorded?\n\nDoes someone need to be notified?\n\nDoes another system need to be updated?\n\nDoes the customer need a response?\n\nDoes the responsibility move somewhere else?\n\nThen map the handoff.\n\nWhen should the intelligent system continue?\n\nWhen should a person take over?\n\nWhat information should follow the responsibility when that happens?\n\nFinally, design for the exception.\n\nWhat happens when the process doesn't go as expected?\n\nThat gives us a simple way to think about the responsibility:\n\nTRIGGER\n\n-> INFORMATION\n\n-> DECISION\n\n-> ACTION\n\n-> HANDOFF\n\n-> OUTCOME\n\n-> EXCEPTION\n\nNow the automation conversation becomes much clearer.\n\nInstead of asking:\n\n\"What AI tool should we use?\"\n\nWe can ask:\n\n\"Which parts of this responsibility are predictable enough for an intelligent system, and which parts should belong to people?\"\n\nThat's a very different way to design automation.\n\nAnd I think it's a much better starting point.\n\nUnderstand the responsibility first.\n\nDesign the operating model second.\n\nChoose the technology third.\n\nBecause technology should be built around how the business needs to operate.\n\nNot the other way around.\n\n#BusinessAutomation #BusinessSystems #BusinessOperations #ProcessImprovement #ArtificialIntelligence",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-016.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-016.png",
+      "altText": "STELLAR Business Automation Series, Volume 2, Post 016: Before You Automate a Process, Map the Responsibility. Understand the responsibility first. Design the operating model second. Choose the technology third."
+    }
   }
 ];
