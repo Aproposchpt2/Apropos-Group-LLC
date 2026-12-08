@@ -4,6 +4,7 @@
 // (ledger key below); published history is never touched.
 export const QUEUE_RESET = "reset/20261207-business-automation-series";
 // Schedule (owner, Dec 7): first post Tue Dec 8, then Mon/Wed/Fri at 11:00 AM PT.
+// Mon Dec 14 is held for Post 004 (not yet received); 005 is Wed Dec 16.
 // Every series post carries its owner-approved STELLAR Platinum graphic (Dec 7, 2026).
 export const DRAFTS = [
   {
@@ -37,6 +38,17 @@ export const DRAFTS = [
       "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-003.png",
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-003.png",
       "altText": "STELLAR Business Automation Series, Article 003: From AI Tools to Intelligent Business Systems. The technology matters. But the business should come first."
+    }
+  },
+  {
+    "key": "stellar-business-automation-series-005",
+    "preferredDate": "2026-12-16",
+    "text": "What does that recurring business process really cost you?\n\nI don't mean the price of the software you use to manage it.\n\nI mean the cost of getting the work done.\n\nPick one recurring function in your business.\n\nCustomer inquiries.\n\nLead follow-up.\n\nSupport intake.\n\nAppointment coordination.\n\nAdministrative processing.\n\nProperty management communication.\n\nNow look at everything required to keep that function operating.\n\nHow much employee time goes into it?\n\nHow many people touch the process?\n\nHow much management attention does it require?\n\nWhat other operating expenses support it?\n\nHow much of the work follows the same predictable process again and again?\n\nAnd here's the question I find especially interesting:\n\nWhat else could those people be doing with that capacity?\n\nBefore deciding whether automation makes financial sense, I think a business should understand the current operating model.\n\nNot just the technology.\n\nNot just the hourly wage.\n\nThe entire function.\n\nThen you have something meaningful to compare.\n\nCurrent operating model.\n\nVersus:\n\nA thoughtfully designed intelligent operating model.\n\nMaybe the existing process is already the right answer.\n\nMaybe part of it should remain human.\n\nMaybe part of it could be handled differently.\n\nThe point isn't to assume automation saves money.\n\nThe point is to understand the economics well enough to make an informed operating decision.\n\nThat's when automation stops being a technology conversation and becomes a business conversation.\n\nSo pick one recurring function in your organization and ask:\n\nWhat does this process really cost us to operate?\n\nYou might be surprised by how useful the question becomes.\n\n#BusinessAutomation #BusinessOperations #OperationalEfficiency #Productivity #BusinessStrategy",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-005.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-005.png",
+      "altText": "STELLAR Business Automation Series, Article 005: What Does That Business Process Really Cost You? Not just the hourly wage. The entire function."
     }
   }
 ];
