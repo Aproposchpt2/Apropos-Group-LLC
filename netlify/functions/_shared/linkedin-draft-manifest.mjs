@@ -137,5 +137,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-012.png",
       "altText": "STELLAR Business Automation Series, Article 012: What Would You Automate in Your Business Today? Don't start with the technology. Start with the responsibility."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-013",
+    "preferredDate": "2027-01-08",
+    "text": "I think businesses need to stop thinking about automation one task at a time.\n\nAutomating a task and redesigning a business function aren't the same thing.\n\nImagine a new sales lead enters the business.\n\nYou could automate the first response.\n\nThat's useful.\n\nBut the business responsibility doesn't end there.\n\nSomeone still needs to determine what the prospect needs.\n\nInformation may need to be collected.\n\nThe opportunity may need to be qualified.\n\nA record needs to be maintained.\n\nThe right person may need to become involved.\n\nAn appointment may need to be coordinated.\n\nFollow-up has to happen.\n\nThe outcome needs to be tracked.\n\nAutomating one task improves one step.\n\nDesigning the business function asks a much larger question:\n\nHow should this entire responsibility operate?\n\nThat's where my thinking about automation has been evolving.\n\nInstead of starting with:\n\n\"What task can we automate?\"\n\nStart with:\n\n\"What responsibility does the business need performed?\"\n\nThen map everything required to perform it.\n\nWhat starts the process?\n\nWhat information is needed?\n\nWhat decisions have to be made?\n\nWhat happens next?\n\nWhich parts are predictable?\n\nWhere is human judgment required?\n\nWhat happens when something doesn't follow the normal process?\n\nWhat defines completion?\n\nOnly then should we decide where technology belongs.\n\nBecause otherwise, we risk creating a collection of automated tasks without actually creating a better operating model.\n\nThe task isn't the business outcome.\n\nThe function is.\n\nThat's the shift I'm exploring now:\n\nDon't just automate the work you already do.\n\nDesign how the responsibility should be performed.\n\nThen build the technology around that.\n\n#BusinessAutomation #BusinessSystems #BusinessOperations #ArtificialIntelligence #BusinessStrategy",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-013.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-013.png",
+      "altText": "STELLAR Business Automation Series, Volume 2, Post 013: Stop Automating Tasks. Start Designing Business Functions. The task isn't the business outcome. The function is."
+    }
   }
 ];
