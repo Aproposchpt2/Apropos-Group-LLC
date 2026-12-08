@@ -291,5 +291,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-026.png",
       "altText": "STELLAR Business Automation Series, Volume 3, Post 026: What Does One Business Function Actually Cost You? Choose one recurring function. Understand what it costs today."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-027",
+    "preferredDate": "2027-02-10",
+    "text": "Your employee's hourly wage isn't necessarily the cost of the business process.\n\nIt's part of the cost.\n\nBut look at the entire function.\n\nMaybe one employee receives the request.\n\nAnother enters or reviews information.\n\nSomeone else makes a decision.\n\nA manager handles exceptions.\n\nSoftware supports the process.\n\nAnother system stores the result.\n\nSomeone follows up.\n\nAnd occasionally, work has to be corrected or repeated.\n\nNow ask:\n\nWhat does that entire function cost the business to operate?\n\nThat's a different question from:\n\n\"What do we pay the employee who performs this task?\"\n\nI think that distinction matters when evaluating automation.\n\nIf we're going to compare a current operating model with an intelligent operating model, the comparison should be meaningful.\n\nThat means looking beyond one person's wage.\n\nConsider the appropriate costs associated with performing the function.\n\nEmployee time.\n\nEmployment-related costs.\n\nManagement involvement.\n\nSoftware.\n\nOutside services.\n\nAdministrative overhead where applicable.\n\nManual coordination.\n\nOther direct operating expenses.\n\nThen understand how those pieces work together.\n\nThe goal isn't to inflate the cost of the current process to make automation look attractive.\n\nAnd it isn't to assume every expense disappears when technology is introduced.\n\nQuite the opposite.\n\nThe goal is an honest comparison.\n\nWhat does the current operating model require?\n\nWhat would the alternative operating model require?\n\nWhat human labor remains?\n\nWhat technology costs are introduced?\n\nWhat existing costs actually change?\n\nOnly then do we have something worth evaluating.\n\nThat's why I keep coming back to this principle:\n\nMeasure the function, not merely the person performing it.\n\nBecause if we're going to make decisions about how a business should operate, we need to understand the economics of the operation itself.\n\nNot just one line item inside it.\n\n#BusinessAutomation #OperatingCosts #BusinessOperations #Profitability #BusinessStrategy",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-027.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-027.png",
+      "altText": "STELLAR Business Automation Series, Volume 3, Post 027: Your Employee's Hourly Wage Isn't the Cost of the Process. Measure the function, not merely the person performing it."
+    }
   }
 ];
