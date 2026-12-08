@@ -280,5 +280,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-025.png",
       "altText": "STELLAR Business Automation Series, Volume 3, Post 025: Before You Calculate Automation ROI, Calculate the Cost of Doing Nothing. The purpose of the analysis shouldn't be to justify automation."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-026",
+    "preferredDate": "2027-02-08",
+    "text": "What does one business function actually cost you?\n\nNot your entire operation.\n\nJust one recurring function.\n\nCustomer care.\n\nLead management.\n\nSales follow-up.\n\nSupport intake.\n\nAppointment coordination.\n\nAdministrative processing.\n\nProperty management communication.\n\nPick one.\n\nThen stop looking at the task and start looking at everything required to keep that function operating.\n\nHow many employees touch it?\n\nHow much of their time does it consume?\n\nWhat management attention does it require?\n\nWhat software supports it?\n\nAre outside services involved?\n\nWhat other operating expenses belong to the function?\n\nHow much manual coordination happens between steps?\n\nAnd how much of that work follows essentially the same process every time?\n\nNow we're beginning to understand the economics of the function.\n\nI think that's important because businesses can become accustomed to recurring work.\n\nThe process happens every day.\n\nEmployees perform it.\n\nThe expense becomes part of operating the company.\n\nEventually, it can become difficult to see the function as something with its own operating model and its own cost.\n\nBut that's exactly what it is.\n\nAnd if you're considering a different operating model, you need something meaningful to compare it against.\n\nNot a guess.\n\nNot simply one employee's hourly wage.\n\nThe current cost of performing the responsibility.\n\nThen you can evaluate an alternative.\n\nWhat would remain human?\n\nWhat could become intelligent workflow?\n\nWhat technology would be required?\n\nWhat new costs would exist?\n\nWhat existing costs might change?\n\nWhat capacity could potentially become available elsewhere?\n\nMaybe the alternative model makes sense.\n\nMaybe it doesn't.\n\nThat's not something I want to decide before doing the analysis.\n\nThe purpose isn't to prove automation is cheaper.\n\nThe purpose is to understand the function well enough to compare two ways of operating it.\n\nSo if you want to explore the economics of automation, don't begin with your entire business.\n\nChoose one recurring function.\n\nUnderstand what it costs today.\n\nThat's your starting point.\n\n#BusinessAutomation #BusinessOperations #OperatingCosts #Profitability #BusinessStrategy",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-026.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-026.png",
+      "altText": "STELLAR Business Automation Series, Volume 3, Post 026: What Does One Business Function Actually Cost You? Choose one recurring function. Understand what it costs today."
+    }
   }
 ];
