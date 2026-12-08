@@ -181,5 +181,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-016.png",
       "altText": "STELLAR Business Automation Series, Volume 2, Post 016: Before You Automate a Process, Map the Responsibility. Understand the responsibility first. Design the operating model second. Choose the technology third."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-017",
+    "preferredDate": "2027-01-18",
+    "text": "I've been thinking about the difference between automating a workflow and designing an intelligent business system.\n\nA workflow can move work from one step to another.\n\nA happens.\n\nThen B.\n\nThen C.\n\nThat's useful.\n\nBut a real business process doesn't always move in a straight line.\n\nA customer provides incomplete information.\n\nA prospect changes what they need.\n\nA request requires approval.\n\nSomething needs to wait.\n\nA condition changes.\n\nThe process needs to move backward.\n\nA situation falls outside the normal rules.\n\nA person needs to become involved.\n\nThen, after that person handles the exception, the system may need to continue.\n\nThat's why I think a business process has to be understood as more than a sequence of steps.\n\nThe system may need to understand:\n\nWhat has already happened?\n\nWhat information do we have?\n\nWhat information is still missing?\n\nWhat is the current status?\n\nWhat business rules apply?\n\nWhat decision comes next?\n\nWho owns the responsibility right now?\n\nWhat should happen if the normal path doesn't apply?\n\nAnd what defines completion?\n\nThat changes the design conversation.\n\nInstead of only building:\n\nSTEP 1 -> STEP 2 -> STEP 3\n\nwe start designing around:\n\nCONTEXT\n\nSTATUS\n\nRULES\n\nDECISIONS\n\nACTIONS\n\nHANDOFFS\n\nEXCEPTIONS\n\nOUTCOMES\n\nNow the technology isn't simply moving something through a sequence.\n\nIt's supporting how the responsibility actually operates.\n\nThat's an important distinction for me.\n\nBecause businesses don't operate like perfect flowcharts.\n\nThings change.\n\nPeople change their minds.\n\nInformation arrives late.\n\nExceptions occur.\n\nJudgment becomes necessary.\n\nA well-designed business system has to account for that reality.\n\nSo before automating a workflow, I would ask:\n\nAre we simply automating the expected path?\n\nOr are we designing a system around how the business actually works?\n\nThose can be two very different things.\n\n#BusinessSystems #BusinessAutomation #BusinessOperations #ProcessDesign #ArtificialIntelligence",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-017.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-017.png",
+      "altText": "STELLAR Business Automation Series, Volume 2, Post 017: A Business Process Is More Than a Workflow. Because businesses don't operate like perfect flowcharts."
+    }
   }
 ];
