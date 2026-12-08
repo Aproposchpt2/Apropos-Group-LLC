@@ -47,10 +47,16 @@ export async function importDrafts(drafts = DRAFTS, existing = null, save = save
     const ledgerKey = `imported/${draft.key}`;
     const current = posts.find((p) => p.importKey === draft.key);
     if (current) {
-      // Attach a graphic added to the manifest later, but only while the draft is still unapproved.
-      const media = draft.media ?? null;
-      if (current.status === "draft" && !current.approvedAt && JSON.stringify(current.media ?? null) !== JSON.stringify(media)) {
-        await save({ ...current, media, updatedAt: new Date().toISOString() });
+      // Keep an unapproved draft in step with the manifest (graphic and date); approved drafts are never changed.
+      if (current.status === "draft" && !current.approvedAt) {
+        const media = draft.media ?? null;
+        const wanted = pacificEleven(draft.preferredDate);
+        const move = wanted !== current.scheduledFor && new Date(wanted) > currentTime && !occupied.has(wanted);
+        const restyle = JSON.stringify(current.media ?? null) !== JSON.stringify(media);
+        if (move || restyle) {
+          if (move) { occupied.delete(current.scheduledFor); occupied.add(wanted); }
+          await save({ ...current, media, scheduledFor: move ? wanted : current.scheduledFor, updatedAt: new Date().toISOString() });
+        }
       }
       continue;
     }
