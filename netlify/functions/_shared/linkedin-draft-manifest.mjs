@@ -346,5 +346,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-031.png",
       "altText": "STELLAR Business Automation Series, Volume 3, Post 031: What Should an Intelligent Operating Model Cost? Whole model against whole model."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-032",
+    "preferredDate": "2027-02-22",
+    "text": "The cheapest automation isn't necessarily the best business decision.\n\nAnd the most expensive system isn't automatically the best one either.\n\nPrice matters.\n\nBut I don't think price should be separated from the operating model we're actually trying to create.\n\nImagine two automation options.\n\nOne costs less.\n\nBut employees still have to move information between systems.\n\nExceptions aren't handled well.\n\nCustomer context gets lost.\n\nRoutine situations regularly require manual intervention.\n\nThe business saves on technology but keeps much of the operational friction.\n\nNow imagine another approach.\n\nIt may cost more to operate.\n\nBut it performs more of the intended responsibility appropriately.\n\nInformation moves where it needs to go.\n\nThe human handoff is clearly designed.\n\nExceptions have a defined path.\n\nEmployees aren't constantly compensating for gaps in the system.\n\nThe customer experience remains aligned with how the business wants to operate.\n\nWhich one is cheaper?\n\nThat's suddenly a more complicated question.\n\nBecause software price and operating cost aren't necessarily the same thing.\n\nA low-cost tool that creates additional manual work can carry costs outside the software itself.\n\nAnd a more capable system still has to justify whatever additional cost it introduces.\n\nThat's why I wouldn't begin with:\n\n\"What's the cheapest automation available?\"\n\nI'd begin with:\n\n\"What responsibility does the business need performed?\"\n\nThen:\n\n\"What operating model are we trying to create?\"\n\nThen compare the options.\n\nWhat does each model cost?\n\nWhat human work remains?\n\nWhat technology is required?\n\nWhere are the handoffs?\n\nHow are exceptions handled?\n\nWhat happens to customer experience?\n\nWhat operating capacity changes?\n\nAnd does the overall business case make sense?\n\nThe objective isn't cheap automation.\n\nAnd it isn't expensive automation.\n\nThe objective is the right operating model at a cost the business can justify.\n\nEvaluate operating value.\n\nNot simply software price.\n\n#BusinessAutomation #BusinessOperations #ROI #BusinessStrategy #OperationalEfficiency",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-032.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-032.png",
+      "altText": "STELLAR Business Automation Series, Volume 3, Post 032: The Cheapest Automation Isn't Necessarily the Best Business Decision. Evaluate operating value. Not simply software price."
+    }
   }
 ];
