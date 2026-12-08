@@ -269,5 +269,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-024.png",
       "altText": "STELLAR Business Automation Series, Volume 2, Post 024: What Would Your Business Look Like If You Designed It Today? Don't automate the business you inherited. Design the business you want to operate."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-025",
+    "preferredDate": "2027-02-05",
+    "text": "Before you calculate the ROI of business automation, calculate the cost of doing nothing.\n\nI don't mean \"doing nothing\" as criticism.\n\nI mean something very specific:\n\nWhat does it cost to continue operating the business function exactly the way you operate it today?\n\nThat's the baseline.\n\nImagine a recurring business function requires employees to:\n\nReceive requests.\n\nCollect information.\n\nEnter data.\n\nAnswer routine questions.\n\nRoute work.\n\nFollow up.\n\nUpdate records.\n\nCommunicate status.\n\nHandle exceptions.\n\nThe proposed automation has a cost.\n\nOf course it does.\n\nBut so does the current operating model.\n\nThat's why I don't think the right comparison is:\n\nAUTOMATION COST\n\nversus\n\n$0\n\nThe better comparison is:\n\nCURRENT OPERATING MODEL\n\nversus\n\nALTERNATIVE OPERATING MODEL\n\nStart by understanding the current model.\n\nHow much employee time does the function require?\n\nHow many people participate?\n\nWhat other employment-related costs should be considered?\n\nWhat software supports the process?\n\nAre outside services involved?\n\nWhat other operating expenses belong to the function?\n\nHow much management attention does it require?\n\nAnd how much of the work is predictable?\n\nOnly after understanding that baseline would I start evaluating an intelligent operating model.\n\nWhat would the new model cost?\n\nWhat human involvement would remain?\n\nWhat technology would be required?\n\nWhat implementation or ongoing operating costs would exist?\n\nWhat capacity could potentially become available elsewhere?\n\nNow we're having a much more useful ROI conversation.\n\nBecause the question isn't:\n\n\"Does automation cost money?\"\n\nIt does.\n\nThe question is:\n\n\"How do the economics of the alternative operating model compare with the economics of the current one?\"\n\nAnd sometimes the current model may still be the better decision.\n\nThat's important too.\n\nThe purpose of the analysis shouldn't be to justify automation.\n\nIt should be to determine whether the business case actually exists.\n\nBefore calculating the return on changing how the business operates, understand the economics of leaving it exactly as it is.\n\nThat's where I'd start.\n\n#BusinessAutomation #ROI #BusinessOperations #Profitability #BusinessStrategy",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-025.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-025.png",
+      "altText": "STELLAR Business Automation Series, Volume 3, Post 025: Before You Calculate Automation ROI, Calculate the Cost of Doing Nothing. The purpose of the analysis shouldn't be to justify automation."
+    }
   }
 ];
