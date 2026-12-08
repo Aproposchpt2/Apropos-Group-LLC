@@ -14,5 +14,11 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-001.png",
       "altText": "STELLAR Business Automation Series, Article 001: What should your business automate first? Start with the work. Not the technology."
     }
+  },
+  // Article 002: no approved branded graphic yet, so text only (handoff: do not substitute a graphic).
+  {
+    "key": "stellar-business-automation-series-002",
+    "preferredDate": "2026-12-11",
+    "text": "I don't think the most useful question in business automation is:\n\n\"What can AI replace?\"\n\nI think the better question is:\n\n\"How should the work be divided?\"\n\nEvery business has predictable work.\n\nInformation gets collected.\n\nRequests get categorized.\n\nRecords get updated.\n\nRoutine questions get answered.\n\nFollow-ups happen.\n\nStatuses get communicated.\n\nThen there is the work that isn't predictable.\n\nA customer has an unusual problem.\n\nA situation requires judgment.\n\nA relationship needs personal attention.\n\nSomething happens that doesn't fit the normal process.\n\nThose two types of work don't necessarily need to be handled the same way.\n\nThat's why I keep coming back to this operating philosophy:\n\nIntelligent systems handle the predictable.\n\nPeople handle the exceptional.\n\nThe objective isn't to automate everything.\n\nIt's to decide where technology makes sense and where people create greater value.\n\nThat changes the automation conversation from:\n\n\"How many people can we replace?\"\n\nto:\n\n\"How can we use our people better?\"\n\nTo me, that's a much more interesting business question.\n\nWhat part of the work in your business is predictable, and what part really needs your people?\n\n#BusinessAutomation #ArtificialIntelligence #BusinessOperations #Productivity #Leadership"
   }
 ];
