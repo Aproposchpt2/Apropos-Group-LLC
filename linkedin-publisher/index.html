@@ -1,37 +1,256 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
   <title>LinkedIn Publisher | Apropos Group LLC</title>
   <style>
-    [hidden]{display:none!important}:root{--navy:#071a2d;--navy2:#102d4b;--gold:#c6a15b;--ivory:#f7f1e5;--white:#fff;--muted:#9eacba;--ok:#87b89a;--bad:#d58479}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 10%,#173c62 0,var(--navy) 42%,#04101d 100%);color:var(--ivory);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}.shell{width:min(1180px,92vw);margin:auto;padding:34px 0 70px}.brand{display:flex;align-items:center;gap:14px;color:var(--ivory);text-decoration:none}.seal{display:grid;place-items:center;width:52px;height:52px;border:1px solid var(--gold);border-radius:50%;font-family:Georgia,serif;font-size:23px;color:var(--gold)}.brand b{display:block;letter-spacing:.12em}.brand small{color:var(--muted);letter-spacing:.08em}.hero{margin:58px 0 28px}.eyebrow{color:var(--gold);font-weight:700;letter-spacing:.15em;text-transform:uppercase;font-size:.78rem}.hero h1{font:500 clamp(2.6rem,6vw,5.4rem)/.95 Georgia,serif;max-width:900px;margin:16px 0}.hero h1 em{color:var(--gold);font-weight:400}.hero p{max-width:780px;color:#c7d0d8;font-size:1.08rem;line-height:1.65}.grid{display:grid;grid-template-columns:.78fr 1.4fr;gap:24px;align-items:start}.card{background:rgba(255,255,255,.055);border:1px solid rgba(198,161,91,.35);border-radius:18px;padding:25px;box-shadow:0 24px 70px rgba(0,0,0,.24);backdrop-filter:blur(12px)}.card h2{font:500 1.55rem Georgia,serif;margin:0 0 16px}.status{padding:14px 16px;border-radius:10px;background:rgba(255,255,255,.055);color:#d7dee4;margin-bottom:16px;line-height:1.5}.status.ok{border-left:3px solid var(--ok)}.status.bad{border-left:3px solid var(--bad)}.facts{display:grid;gap:10px;margin:20px 0}.fact{display:flex;justify-content:space-between;gap:15px;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:9px}.fact span,.muted{color:var(--muted)}.fact b{text-align:right}button,.button{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:11px 17px;font-weight:750;text-decoration:none;cursor:pointer}.primary{background:var(--gold);color:#091827}.secondary{background:transparent;color:var(--ivory);border:1px solid rgba(255,255,255,.28)}.danger{background:transparent;color:#ffc2ba;border:1px solid rgba(213,132,121,.55)}button:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.message{min-height:26px;margin-top:14px;color:#cbd4db}.message.error{color:#ffc2ba}.message.success{color:#aee0bf}.queue-head{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;margin-bottom:18px}.queue{display:grid;gap:15px}.post{background:#061626;border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:18px}.post.approved{border-color:rgba(135,184,154,.65)}.post.published{opacity:.72}.post-top{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}.badge{border-radius:999px;padding:5px 10px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.08)}.badge.approved{color:#aee0bf}.badge.draft{color:#f4d79f}.badge.published{color:#b7c6d5}textarea,input{width:100%;border-radius:10px;border:1px solid rgba(198,161,91,.32);background:#04111e;color:var(--white);padding:12px;font:inherit}textarea{min-height:145px;resize:vertical;line-height:1.5}input{margin-top:10px}.post-media{display:block;width:100%;aspect-ratio:1200/630;object-fit:contain;background:#000;border:1px solid rgba(198,161,91,.28);border-radius:10px;margin:0 0 12px}.post .actions{margin-top:11px}.empty{padding:24px;text-align:center;color:var(--muted)}.foot{margin-top:34px;color:var(--muted);font-size:.9rem}.foot a{color:var(--gold)}@media(max-width:800px){.grid{grid-template-columns:1fr}.hero{margin-top:44px}.queue-head{display:block}.shell{padding-top:22px}}
+    [hidden]{display:none!important}
+    :root{--bg:#08182e;--panel:#0b1f38;--panel2:#091b30;--line:#233a54;--line2:#304158;--ink:#f1f3f8;--muted:#b0bdd0;--gold:#d9b56b;--ok:#6ee7a0;--bad:#ff8f86;--draft:#f4d79f;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:var(--ink);background:var(--bg)}
+    *{box-sizing:border-box}
+    html{height:100%;overflow:hidden}
+    body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden;background:var(--bg)}
+    button,input,textarea{font:inherit}
+    button{min-height:42px;border-radius:9px;border:1px solid var(--line2);background:transparent;color:var(--ink);padding:9px 14px;font-weight:700;cursor:pointer;transition:background .14s,border-color .14s,transform .14s}
+    button:hover:not(:disabled){border-color:var(--gold);background:rgba(217,181,107,.08)}
+    button:disabled{opacity:.45;cursor:not-allowed}
+    button.gold{background:var(--gold);border-color:var(--gold);color:#101b29}
+    button.gold:hover:not(:disabled){background:#e6c684}
+    button.danger{color:#ffc2ba;border-color:rgba(255,143,134,.5)}
+    a{color:var(--gold)}
+
+    header{flex:0 0 auto;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:14px 3vw;border-bottom:1px solid var(--line2)}
+    header small{display:block;color:var(--gold);font-size:10px;font-weight:800;letter-spacing:.16em}
+    header h1{margin:2px 0 0;font:700 22px Georgia,serif}
+    header nav{display:flex;gap:16px;font-size:13px;font-weight:700}
+    header nav a{text-decoration:none}
+
+    main{flex:1;min-height:0;padding:16px 3vw;overflow:hidden}
+    .layout{height:100%;display:grid;grid-template-columns:clamp(270px,26vw,330px) minmax(0,1fr);gap:16px}
+
+    /* LEFT: Admin Panel */
+    .admin-panel{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-right:4px}
+    .admin-panel section{background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:14px 15px;margin-bottom:12px}
+    .section-hdr{display:flex;align-items:center;gap:9px;margin-bottom:10px}
+    .stage-pill{background:var(--gold);color:#101b29;font-size:9px;font-weight:800;letter-spacing:.1em;padding:3px 9px;border-radius:20px;text-transform:uppercase}
+    .section-name{font-size:13px;font-weight:700;color:#cdd8e8}
+    .conn{padding:10px 12px;border-radius:8px;background:rgba(255,255,255,.04);border-left:3px solid var(--line2);font-size:13px;margin-bottom:10px}
+    .conn.ok{border-left-color:var(--ok)}.conn.bad{border-left-color:var(--bad)}
+    .facts{display:grid;gap:7px;font-size:13px}
+    .fact{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(255,255,255,.07);padding-bottom:6px}
+    .fact span{color:var(--muted)}.fact b{text-align:right}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .stat{background:#07192c;border:1px solid #1a3450;border-radius:9px;padding:10px;text-align:center}
+    .stat strong{display:block;font-size:22px;line-height:1.1}
+    .stat small{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.1em}
+    .stat.approved strong{color:var(--ok)}.stat.draft strong{color:var(--draft)}
+    .stack{display:grid;gap:8px}
+    .stack button,.stack a.btn{width:100%}
+    a.btn{display:flex;align-items:center;justify-content:center;min-height:42px;border-radius:9px;border:1px solid var(--line2);color:var(--ink);text-decoration:none;font-weight:700}
+    a.btn.gold{background:var(--gold);border-color:var(--gold);color:#101b29}
+    .view-toggle{display:grid;grid-template-columns:1fr 1fr;min-width:280px;border:1px solid #3a5570;border-radius:8px;overflow:hidden}
+    .view-toggle button{border:0;border-radius:0;min-height:38px;font-size:12px;color:var(--muted)}
+    .view-toggle button+button{border-left:1px solid #3a5570}
+    .view-toggle button[aria-pressed=true]{background:var(--gold);color:#101b29}
+    .message{min-height:20px;font-size:13px;color:var(--muted);margin-top:4px}
+    .message.success{color:var(--ok)}.message.error{color:#ffc2ba}
+
+    /* CENTER: post listing */
+    .list-panel{min-height:0;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+    .list-head{flex:0 0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line)}
+    .list-head h2{margin:0;font:700 20px Georgia,serif}
+    .list-head .count{display:block;color:var(--muted);font-size:13px}
+    .list{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:10px;display:flex;flex-direction:column;gap:7px}
+    .row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:12px;width:100%;min-height:58px;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.035);text-align:left;font-weight:400}
+    .row:hover:not(:disabled){transform:translateX(3px);background:rgba(217,181,107,.07)}
+    .row.selected{border-color:var(--gold);background:rgba(217,181,107,.1)}
+    .idx{width:38px;height:38px;border-radius:9px;display:grid;place-items:center;background:rgba(217,181,107,.12);color:var(--gold);font-size:11px;font-weight:800}
+    .row-name{min-width:0;font-weight:700;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .row-date{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;white-space:nowrap}
+    .dot{width:9px;height:9px;border-radius:50%;background:var(--draft)}
+    .dot.approved{background:var(--ok)}.dot.published{background:#8aa0b8}
+    .empty{padding:30px;text-align:center;color:var(--muted)}
+
+    /* LEFT DRAWER: selected post */
+    .drawer-backdrop{position:fixed;inset:0;z-index:220;background:rgba(2,6,23,.6);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+    .drawer{position:fixed;z-index:230;left:0;top:0;width:clamp(390px,36vw,580px);max-width:100vw;height:100vh;height:100dvh;display:flex;flex-direction:column;background:linear-gradient(160deg,#0a1d36,#0b2140);border-right:1px solid rgba(217,181,107,.45);box-shadow:24px 0 70px rgba(0,0,0,.5);transform:translateX(-102%);transition:transform .24s cubic-bezier(.22,.8,.2,1)}
+    .drawer.open{transform:translateX(0)}
+    .drawer-head{flex:0 0 auto;display:flex;align-items:flex-start;gap:12px;padding:18px 20px 14px;border-bottom:1px solid var(--line)}
+    .drawer-head .heading{flex:1;min-width:0}
+    .drawer-head small{display:block;color:var(--gold);font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    .drawer-head h2{margin:4px 0 4px;font:700 21px/1.2 Georgia,serif}
+    .drawer-head p{margin:0;color:var(--muted);font-size:13px}
+    .drawer-nav{display:flex;gap:6px;flex:none}
+    .drawer-nav button{min-height:40px;padding:6px 11px;font-size:12px}
+    .drawer-nav .close{width:40px;padding:0;font-size:24px;line-height:1}
+    .badge{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:20px;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.08);color:var(--draft)}
+    .badge.approved{color:var(--ok)}.badge.published{color:#b7c6d5}
+    .drawer-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:16px 20px}
+    .drawer-body img{display:block;width:100%;max-height:44vh;object-fit:contain;background:#000;border:1px solid rgba(217,181,107,.3);border-radius:10px;margin-bottom:14px}
+    .drawer-body label{display:block;color:var(--muted);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin:12px 0 6px}
+    .drawer-body textarea,.drawer-body input{width:100%;border-radius:9px;border:1px solid var(--line2);background:#04111e;color:#fff;padding:11px 12px}
+    .drawer-body textarea{min-height:300px;resize:vertical;line-height:1.5}
+    .drawer-body textarea:focus,.drawer-body input:focus{outline:2px solid rgba(217,181,107,.3);border-color:var(--gold)}
+    .readonly{white-space:pre-wrap;line-height:1.55;background:#04111e;border:1px solid var(--line2);border-radius:9px;padding:12px}
+    .err{margin-top:10px;color:#ffc2ba;font-size:13px}
+    .drawer-foot{flex:0 0 auto;display:flex;gap:8px;flex-wrap:wrap;padding:14px 20px max(14px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+    .drawer-foot .grow{flex:1}
+    body.drawer-open{overflow:hidden}
+
+    @media(max-width:860px){
+      header{padding:10px 14px}header h1{font-size:18px}header nav{font-size:12px}
+      main{padding:12px;overflow-y:auto}
+      html,body{overflow:auto;height:auto}body{min-height:100dvh}
+      .layout{height:auto;grid-template-columns:1fr}
+      .admin-panel{overflow:visible;padding:0}
+      .list-panel{min-height:60dvh;order:-1}
+      .list-head{flex-wrap:wrap}.view-toggle{min-width:0;width:100%}
+      .drawer{width:100vw}
+    }
+    @media(max-width:620px){
+      .row{grid-template-columns:40px minmax(0,1fr);grid-template-areas:'idx name' 'idx date';row-gap:2px}
+      .idx{grid-area:idx}.row-name{grid-area:name;white-space:normal;line-height:1.3}.row-date{grid-area:date;font-size:12px}
+    }
   </style>
 </head>
-<body><main class="shell">
-  <a class="brand" href="/"><span class="seal">AG</span><span><b>APROPOS GROUP LLC</b><small>LinkedIn Publishing Control</small></span></a>
-  <header class="hero"><span class="eyebrow">AG Publisher · Controlled Automation</span><h1>Review once. Publish <em>on schedule.</em></h1><p>Prepare Apropos Group LLC messages for Jeffery Mitchell's LinkedIn network. Nothing publishes until you approve it.</p></header>
-  <section class="grid">
-    <aside class="card"><h2>Connection & Schedule</h2><div class="status" id="status">Checking LinkedIn authorization…</div>
-      <div class="facts"><div class="fact"><span>Target</span><b>Jeffery Mitchell</b></div><div class="fact"><span>Cadence</span><b>Mon / Wed / Fri</b></div><div class="fact"><span>Time</span><b>11:00 AM Pacific</b></div><div class="fact"><span>Control</span><b>Approval required</b></div></div>
-      <div class="actions"><a class="button primary" id="connect" href="/linkedin-personal-auth">Connect LinkedIn</a><a class="button secondary" href="https://www.linkedin.com/company/aproposgroupllc/" target="_blank" rel="noopener">Company Page</a></div><div class="message" id="message"></div>
+<body>
+<header>
+  <div><small>APROPOS GROUP LLC · STELLAR</small><h1>LinkedIn Publisher</h1></div>
+  <nav><a href="https://www.linkedin.com/company/aproposgroupllc/" target="_blank" rel="noopener">Company Page ↗</a></nav>
+</header>
+<main>
+  <div class="layout">
+    <!-- LEFT: Admin Panel -->
+    <aside class="admin-panel" aria-label="Admin panel">
+      <section>
+        <div class="section-hdr"><span class="stage-pill">Connection</span><span class="section-name">LinkedIn account</span></div>
+        <div class="conn" id="status">Checking LinkedIn authorization…</div>
+        <a class="btn gold" id="connect" href="/linkedin-personal-auth">Connect LinkedIn</a>
+      </section>
+      <section>
+        <div class="section-hdr"><span class="stage-pill">Schedule</span><span class="section-name">Automatic posting</span></div>
+        <div class="facts">
+          <div class="fact"><span>Target</span><b>Jeffery Mitchell</b></div>
+          <div class="fact"><span>Cadence</span><b>Mon / Wed / Fri</b></div>
+          <div class="fact"><span>Time</span><b>11:00 AM Pacific</b></div>
+          <div class="fact"><span>Control</span><b>Approval required</b></div>
+        </div>
+      </section>
+      <section>
+        <div class="section-hdr"><span class="stage-pill">Queue</span><span class="section-name">Status</span></div>
+        <div class="stats">
+          <div class="stat draft"><strong id="stat-draft">–</strong><small>Drafts</small></div>
+          <div class="stat approved"><strong id="stat-approved">–</strong><small>Approved</small></div>
+          <div class="stat"><strong id="stat-published">–</strong><small>Published</small></div>
+        </div>
+      </section>
+      <section>
+        <div class="section-hdr"><span class="stage-pill">Actions</span><span class="section-name">Manage posts</span></div>
+        <div class="stack">
+          <button class="gold" id="approve-all">Approve all drafts</button>
+          <button id="refresh">Refresh</button>
+        </div>
+        <div class="message" id="message" role="status"></div>
+      </section>
+      <div class="message" style="padding:0 4px">© 2026 Apropos Group LLC · <a href="/privacy">Privacy Policy</a></div>
     </aside>
-    <section class="card"><div class="queue-head"><div><h2>Active Posting Queue</h2><div class="muted">Edit drafts and approve them for automatic publishing.</div></div><div class="actions" style="margin-top:0"><button class="primary" id="approve-all">Approve all drafts</button><button class="secondary" id="refresh">Refresh</button></div></div><div class="queue" id="queue"><div class="empty">Loading drafts…</div></div><div class="queue-head" style="margin-top:28px"><div><h2>Published History</h2><div class="muted">Successful publications retained as the authoritative LinkedIn history for Operations Center telemetry.</div></div><button class="secondary" id="toggle-history" aria-expanded="false" aria-controls="history">View published history</button></div><div class="queue" id="history" hidden><div class="empty">Loading publication history…</div></div></section>
-  </section>
-  <div class="foot">© 2026 Apropos Group LLC · <a href="/privacy">Privacy Policy</a></div>
+
+    <!-- CENTER: post listing (name and date) -->
+    <section class="list-panel" aria-labelledby="list-title">
+      <div class="list-head"><div><h2 id="list-title">Posting Queue</h2><span class="count" id="list-count"></span></div><div class="view-toggle" role="group" aria-label="Show posts"><button id="view-queue" aria-pressed="true">Posting queue</button><button id="view-history" aria-pressed="false">Published history</button></div></div>
+      <div class="list" id="list"><div class="empty">Loading posts…</div></div>
+    </section>
+  </div>
 </main>
+
+<!-- LEFT DRAWER: selected post -->
+<div class="drawer-backdrop" id="backdrop" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="d-title" role="dialog">
+  <div class="drawer-head">
+    <div class="heading"><small id="d-kicker">Post</small><h2 id="d-title"></h2><p id="d-date"></p></div>
+    <div class="drawer-nav"><button id="d-prev" aria-label="Previous post">‹ Prev</button><button id="d-next" aria-label="Next post">Next ›</button><button class="close" id="d-close" aria-label="Close">×</button></div>
+  </div>
+  <div class="drawer-body" id="d-body"></div>
+  <div class="drawer-foot" id="d-foot"></div>
+</aside>
+
 <script>
-const statusBox=document.getElementById('status'),connect=document.getElementById('connect'),message=document.getElementById('message'),queue=document.getElementById('queue'),historyBox=document.getElementById('history');
+const $=id=>document.getElementById(id);
+const statusBox=$('status'),connect=$('connect'),message=$('message'),list=$('list'),drawer=$('drawer'),backdrop=$('backdrop');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let posts=[],view='queue',current=null;
+
 function show(text,type=''){message.textContent=text;message.className=`message ${type}`}
-function localInput(iso){const d=new Date(iso),pad=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`}
-async function api(options={}){const response=await fetch('/api/linkedin-queue',{credentials:'same-origin',cache:'no-store',headers:{'Content-Type':'application/json'},...options});const data=await response.json();if(!response.ok)throw new Error(data.message||'Queue request failed.');return data}
-function render(posts){const active=posts.filter(p=>p.status!=='published'),published=posts.filter(p=>p.status==='published').sort((a,b)=>String(b.publishedAt||'').localeCompare(String(a.publishedAt||'')));queue.innerHTML=active.length?active.map((p,i)=>`<article class="post ${esc(p.status)}" data-id="${esc(p.id)}"><div class="post-top"><b>Post ${i+1}</b><span class="badge ${esc(p.status)}">${esc(p.status)}</span></div>${p.media?.previewUrl?`<img class="post-media" src="${esc(p.media.previewUrl)}" alt="${esc(p.media.altText||'Approved LinkedIn creative')}" loading="lazy">`:``}<textarea maxlength="3000">${esc(p.text)}</textarea><input type="datetime-local" value="${localInput(p.scheduledFor)}"><div class="muted" style="margin-top:8px">${new Date(p.scheduledFor).toLocaleString([],{dateStyle:'medium',timeStyle:'short'})}${p.lastError?` · Error: ${esc(p.lastError)}`:''}</div><div class="actions"><button class="secondary save">Save changes</button>${p.status==='approved'?'<button class="primary draft">Return to draft</button>':'<button class="primary approve">Approve for automatic posting</button>'}<button class="danger delete">Delete</button></div></article>`).join(''):'<div class="empty">No active posts are queued.</div>';historyBox.innerHTML=published.length?published.map((p,i)=>`<article class="post published"><div class="post-top"><b>Published ${i+1}</b><span class="badge published">PUBLISHED</span></div>${p.media?.previewUrl?`<img class="post-media" src="${esc(p.media.previewUrl)}" alt="${esc(p.media.altText||'Published LinkedIn creative')}" loading="lazy">`:``}<div style="white-space:pre-wrap;line-height:1.5">${esc(p.text)}</div><div class="muted" style="margin-top:10px">Published ${p.publishedAt?new Date(p.publishedAt).toLocaleString():'successfully'}${p.postId?` · ${esc(p.postId)}`:''}</div></article>`).join(''):'<div class="empty">No published history is available yet.</div>'}
-async function loadQueue(){try{const data=await api();render(data.posts)}catch(error){queue.innerHTML=`<div class="empty">${esc(error.message)}</div>`}}
-async function loadStatus(){try{const response=await fetch('/api/linkedin-personal-status',{credentials:'same-origin',cache:'no-store'}),data=await response.json();if(data.connected){statusBox.textContent=`Connected to ${data.name||'Jeffery Mitchell'} — automation ready`;statusBox.className='status ok';connect.textContent='Reconnect LinkedIn';await loadQueue()}else{statusBox.textContent='LinkedIn authorization is required.';statusBox.className='status';queue.innerHTML='<div class="empty">Connect LinkedIn to load the posting queue.</div>'}}catch(error){statusBox.textContent='Connection status unavailable.';statusBox.className='status bad';show(error.message,'error')}}
-document.getElementById('approve-all').addEventListener('click',async event=>{const button=event.currentTarget,count=queue.querySelectorAll('.post.draft').length;if(!count){show('There are no drafts waiting for approval.','');return}if(!confirm(`Approve all ${count} drafts for automatic posting on their scheduled dates?`))return;button.disabled=true;try{const data=await api({method:'POST',body:JSON.stringify({action:'approve_all'})});show(`${data.approved} drafts approved for automatic posting.`,'success');await loadQueue()}catch(error){show(error.message,'error')}finally{button.disabled=false}});
-const historyToggle=document.getElementById('toggle-history');function historyLabel(){const n=historyBox.querySelectorAll('.post.published').length,open=!historyBox.hidden;historyToggle.textContent=open?'Hide published history':`View published history${n?` (${n})`:''}`;historyToggle.setAttribute('aria-expanded',String(open))}historyToggle.addEventListener('click',()=>{historyBox.hidden=!historyBox.hidden;historyLabel()});new MutationObserver(historyLabel).observe(historyBox,{childList:true});
-queue.addEventListener('click',async event=>{const button=event.target.closest('button');if(!button)return;const post=button.closest('.post'),id=post.dataset.id;button.disabled=true;try{if(button.classList.contains('delete')){if(!confirm('Delete this draft?'))return;await api({method:'DELETE',body:JSON.stringify({id})})}else{let action=button.classList.contains('approve')?'approve':button.classList.contains('draft')?'return_to_draft':'update';const body={id,action};if(action==='update'){body.text=post.querySelector('textarea').value.trim();body.scheduledFor=new Date(post.querySelector('input').value).toISOString()}await api({method:'POST',body:JSON.stringify(body)})}show('Queue updated.','success');await loadQueue()}catch(error){show(error.message,'error')}finally{button.disabled=false}});
-document.getElementById('refresh').addEventListener('click',loadQueue);
-const params=new URLSearchParams(location.search);if(params.get('linkedin')==='connected'){show('LinkedIn authorization completed. Automatic scheduling is ready.','success');history.replaceState({},'',location.pathname)}else if(params.get('linkedin')==='error'){show(params.get('detail')||'LinkedIn authorization failed.','error')}
+function localInput(iso){const d=new Date(iso),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`}
+function when(iso){return iso?new Date(iso).toLocaleString([],{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):''}
+function nameOf(p){if(p.title)return p.title;const line=String(p.text||'').split('\n').find(l=>l.trim())||'Untitled post';return line.length>90?line.slice(0,88)+'…':line}
+function numberOf(p,i){const m=String(p.importKey||'').match(/-(\d{3}|v\d+-recap)$/);return m?(m[1].includes('recap')?'RCP':m[1]):String(i+1).padStart(2,'0')}
+async function api(options={}){const r=await fetch('/api/linkedin-queue',{credentials:'same-origin',cache:'no-store',headers:{'Content-Type':'application/json'},...options});const data=await r.json();if(!r.ok)throw new Error(data.message||'Queue request failed.');return data}
+
+function visible(){
+  if(view==='history')return posts.filter(p=>p.status==='published').sort((a,b)=>String(b.publishedAt||'').localeCompare(String(a.publishedAt||'')));
+  return posts.filter(p=>p.status!=='published').sort((a,b)=>String(a.scheduledFor).localeCompare(String(b.scheduledFor)));
+}
+function renderStats(){
+  $('stat-draft').textContent=posts.filter(p=>p.status==='draft').length;
+  $('stat-approved').textContent=posts.filter(p=>p.status==='approved').length;
+  $('stat-published').textContent=posts.filter(p=>p.status==='published').length;
+}
+function renderList(){
+  const items=visible();
+  $('list-title').textContent=view==='history'?'Published History':'Posting Queue';
+  $('list-count').textContent=`${items.length} post${items.length===1?'':'s'}`;
+  list.innerHTML=items.length?items.map((p,i)=>`<button class="row${current===p.id?' selected':''}" data-id="${esc(p.id)}"><span class="idx">${esc(numberOf(p,i))}</span><span class="row-name">${esc(nameOf(p))}</span><span class="row-date"><span class="dot ${esc(p.status)}" title="${esc(p.status)}"></span>${esc(when(view==='history'?(p.publishedAt||p.scheduledFor):p.scheduledFor))}</span></button>`).join('')
+    :`<div class="empty">${view==='history'?'No published posts yet.':'No active posts are queued.'}</div>`;
+}
+function render(){renderStats();renderList();if(current){const p=posts.find(x=>x.id===current);p?fillDrawer(p):closeDrawer()}}
+
+function fillDrawer(p){
+  const items=visible(),i=items.findIndex(x=>x.id===p.id),pub=p.status==='published';
+  $('d-kicker').innerHTML=`${pub?'Published':'Post'} ${esc(i>=0?numberOf(p,i):'')} <span class="badge ${esc(p.status)}">${esc(p.status)}</span>`;
+  $('d-title').textContent=nameOf(p);
+  $('d-date').textContent=pub?`Published ${when(p.publishedAt)}`:`Scheduled ${when(p.scheduledFor)}`;
+  $('d-prev').disabled=i<=0;$('d-next').disabled=i<0||i>=items.length-1;
+  const img=p.media?.previewUrl?`<img src="${esc(p.media.previewUrl)}" alt="${esc(p.media.altText||'Post graphic')}">`:'';
+  $('d-body').innerHTML=pub
+    ?`${img}<label>Post text</label><div class="readonly">${esc(p.text)}</div>${p.postId?`<label>LinkedIn ID</label><div class="readonly">${esc(p.postId)}</div>`:''}`
+    :`${img}<label for="d-text">Post text</label><textarea id="d-text" maxlength="3000">${esc(p.text)}</textarea><label for="d-when">Publish date and time</label><input id="d-when" type="datetime-local" value="${localInput(p.scheduledFor)}">${p.lastError?`<div class="err">Last error: ${esc(p.lastError)}</div>`:''}`;
+  $('d-foot').innerHTML=pub?'<span class="grow"></span><button id="d-done">Close</button>'
+    :`<button id="d-save">Save changes</button>${p.status==='approved'?'<button class="gold" id="d-draft">Return to draft</button>':'<button class="gold" id="d-approve">Approve for automatic posting</button>'}<span class="grow"></span><button class="danger" id="d-delete">Delete</button>`;
+}
+function openDrawer(id){const p=posts.find(x=>x.id===id);if(!p)return;current=id;fillDrawer(p);renderList();backdrop.hidden=false;drawer.classList.add('open');drawer.setAttribute('aria-hidden','false');document.body.classList.add('drawer-open');setTimeout(()=>$('d-close').focus(),50)}
+function closeDrawer(){current=null;drawer.classList.remove('open');drawer.setAttribute('aria-hidden','true');backdrop.hidden=true;document.body.classList.remove('drawer-open');renderList()}
+function step(dir){const items=visible(),i=items.findIndex(x=>x.id===current);const n=items[i+dir];if(n)openDrawer(n.id)}
+
+async function loadQueue(){try{const data=await api();posts=data.posts||[];render()}catch(e){list.innerHTML=`<div class="empty">${esc(e.message)}</div>`}}
+async function loadStatus(){try{const r=await fetch('/api/linkedin-personal-status',{credentials:'same-origin',cache:'no-store'}),d=await r.json();if(d.connected){statusBox.textContent=`Connected to ${d.name||'Jeffery Mitchell'} — automation ready`;statusBox.className='conn ok';connect.textContent='Reconnect LinkedIn';connect.classList.remove('gold');await loadQueue()}else{statusBox.textContent='LinkedIn authorization is required.';statusBox.className='conn';list.innerHTML='<div class="empty">Connect LinkedIn to load the posting queue.</div>'}}catch(e){statusBox.textContent='Connection status unavailable.';statusBox.className='conn bad';show(e.message,'error')}}
+
+async function act(body,okText,button){if(button)button.disabled=true;try{await api({method:body._method||'POST',body:JSON.stringify(body)});show(okText,'success');await loadQueue()}catch(e){show(e.message,'error')}finally{if(button)button.disabled=false}}
+
+list.addEventListener('click',e=>{const row=e.target.closest('.row');if(row)openDrawer(row.dataset.id)});
+backdrop.addEventListener('click',closeDrawer);
+$('d-close').addEventListener('click',closeDrawer);
+$('d-prev').addEventListener('click',()=>step(-1));
+$('d-next').addEventListener('click',()=>step(1));
+document.addEventListener('keydown',e=>{if(!drawer.classList.contains('open'))return;if(e.key==='Escape')closeDrawer();if(e.target.tagName!=='TEXTAREA'&&e.target.tagName!=='INPUT'){if(e.key==='ArrowUp')step(-1);if(e.key==='ArrowDown')step(1)}});
+$('d-foot').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||!current)return;const id=current;
+  if(b.id==='d-done')return closeDrawer();
+  if(b.id==='d-approve')return act({id,action:'approve'},'Post approved for automatic posting.',b);
+  if(b.id==='d-draft')return act({id,action:'return_to_draft'},'Post returned to draft.',b);
+  if(b.id==='d-save'){const text=$('d-text').value.trim(),v=$('d-when').value;if(!v)return show('Choose a publish date and time.','error');return act({id,action:'update',text,scheduledFor:new Date(v).toISOString()},'Changes saved. Approve again to keep it scheduled.',b)}
+  if(b.id==='d-delete'){if(!confirm('Delete this post from the queue?'))return;b.disabled=true;try{await api({method:'DELETE',body:JSON.stringify({id})});show('Post deleted.','success');closeDrawer();await loadQueue()}catch(err){show(err.message,'error');b.disabled=false}}
+});
+$('approve-all').addEventListener('click',async e=>{const b=e.currentTarget,count=posts.filter(p=>p.status==='draft'&&new Date(p.scheduledFor)>new Date()).length;if(!count)return show('There are no drafts waiting for approval.');if(!confirm(`Approve all ${count} drafts for automatic posting on their scheduled dates?`))return;b.disabled=true;try{const d=await api({method:'POST',body:JSON.stringify({action:'approve_all'})});show(`${d.approved} drafts approved for automatic posting.`,'success');await loadQueue()}catch(err){show(err.message,'error')}finally{b.disabled=false}});
+$('refresh').addEventListener('click',loadQueue);
+function setView(v){view=v;$('view-queue').setAttribute('aria-pressed',String(v==='queue'));$('view-history').setAttribute('aria-pressed',String(v==='history'));if(current)closeDrawer();renderList()}
+$('view-queue').addEventListener('click',()=>setView('queue'));
+$('view-history').addEventListener('click',()=>setView('history'));
+
+const params=new URLSearchParams(location.search);
+if(params.get('linkedin')==='connected'){show('LinkedIn authorization completed. Automatic scheduling is ready.','success');history.replaceState({},'',location.pathname)}
+else if(params.get('linkedin')==='error'){show(params.get('detail')||'LinkedIn authorization failed.','error')}
 loadStatus();
-</script></body></html>
+</script>
+</body>
+</html>

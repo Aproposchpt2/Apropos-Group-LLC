@@ -47,15 +47,22 @@ export async function importDrafts(drafts = DRAFTS, existing = null, save = save
     const ledgerKey = `imported/${draft.key}`;
     const current = posts.find((p) => p.importKey === draft.key);
     if (current) {
+      // The display title is label-only metadata (never published), so it is kept in step on every post.
+      if (draft.title && current.title !== draft.title) {
+        current.title = draft.title;
+        current._titleChanged = true;
+        if (current.status !== "draft" || current.approvedAt) { const { _titleChanged, ...rest } = current; await save({ ...rest, updatedAt: new Date().toISOString() }); }
+      }
       // Keep an unapproved draft in step with the manifest (graphic and date); approved drafts are never changed.
       if (current.status === "draft" && !current.approvedAt) {
         const media = draft.media ?? null;
         const wanted = pacificEleven(draft.preferredDate);
         const move = wanted !== current.scheduledFor && new Date(wanted) > currentTime && !occupied.has(wanted);
         const restyle = JSON.stringify(current.media ?? null) !== JSON.stringify(media);
-        if (move || restyle) {
+        if (move || restyle || current._titleChanged) {
           if (move) { occupied.delete(current.scheduledFor); occupied.add(wanted); }
-          await save({ ...current, media, scheduledFor: move ? wanted : current.scheduledFor, updatedAt: new Date().toISOString() });
+          const { _titleChanged, ...rest } = current;
+          await save({ ...rest, media, scheduledFor: move ? wanted : current.scheduledFor, updatedAt: new Date().toISOString() });
         }
       }
       continue;
@@ -79,7 +86,7 @@ export async function importDrafts(drafts = DRAFTS, existing = null, save = save
     if (occupied.has(scheduledFor)) throw new Error("No available cadence slot for draft");
     const now = new Date().toISOString();
     const post = {
-      id: draft.id || crypto.randomUUID(), importKey: draft.key, text: draft.text, media: draft.media ?? null, scheduledFor,
+      id: draft.id || crypto.randomUUID(), importKey: draft.key, title: draft.title || null, text: draft.text, media: draft.media ?? null, scheduledFor,
       timeZone: "America/Los_Angeles", status: "draft", approvedAt: null,
       publishedAt: null, postId: null, createdAt: now, updatedAt: now, lastError: null,
     };
