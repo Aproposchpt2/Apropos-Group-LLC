@@ -324,5 +324,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-029.png",
       "altText": "STELLAR Business Automation Series, Volume 3, Post 029: Automation Doesn't Create Value Just Because It Saves Time. The business creates the value by deciding what happens next."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-030",
+    "preferredDate": "2027-02-17",
+    "text": "Before you add headcount, understand the capacity you already have.\n\nSometimes a business absolutely needs another person.\n\nGrowth creates more customers.\n\nMore customers create more work.\n\nAnd eventually, more work may require more people.\n\nBut I don't think headcount should automatically be the first answer to every capacity problem.\n\nFirst, look at what your existing team is actually doing.\n\nHow much time is spent on customer relationships?\n\nHow much requires judgment?\n\nHow much involves problem-solving?\n\nHow much creates meaningful business value?\n\nAnd how much time is spent on predictable work?\n\nEntering information.\n\nRouting requests.\n\nUpdating records.\n\nSending routine follow-ups.\n\nChecking statuses.\n\nCoordinating repetitive activities.\n\nAnswering the same questions.\n\nMoving information between systems.\n\nNow the capacity question becomes more interesting.\n\nIs the team overloaded because the business truly needs more human capacity?\n\nOr is human capacity being consumed by work that could be performed differently?\n\nThose situations may require completely different solutions.\n\nIf predictable responsibilities can be handled appropriately by an intelligent system, existing employees may gain additional capacity.\n\nThen the business has choices.\n\nRedirect that capacity toward customers.\n\nGive salespeople more time to sell.\n\nGive managers more time to manage.\n\nGive specialists more time for complex work.\n\nSupport additional business volume.\n\nOr determine that additional hiring is still necessary.\n\nThat's the point.\n\nAutomation doesn't make hiring unnecessary.\n\nIt can give the business better information before making the hiring decision.\n\nInstead of asking:\n\n\"Do we need another employee?\"\n\nI think the better sequence may be:\n\nWhat work needs to be performed?\n\nWhich responsibilities require people?\n\nWhich responsibilities are predictable?\n\nHow is our existing capacity currently being used?\n\nCould the operating model change?\n\nAnd then:\n\nDo we still need additional headcount?\n\nMaybe the answer is yes.\n\nBut now it's an informed yes.\n\nBefore adding capacity, understand the capacity you already have.\n\n#BusinessAutomation #WorkforceStrategy #BusinessOperations #Productivity #BusinessStrategy",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-030.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-030.png",
+      "altText": "STELLAR Business Automation Series, Volume 3, Post 030: Before You Add Headcount, Understand the Capacity You Already Have. Maybe the answer is yes. But now it's an informed yes."
+    }
   }
 ];
