@@ -159,5 +159,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-014.png",
       "altText": "STELLAR Business Automation Series, Volume 2, Post 014: Your Business Already Has an Operating System. The opportunity is to make it intentional."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-015",
+    "preferredDate": "2027-01-13",
+    "text": "I've started to believe that one of the most important parts of business automation isn't the automation itself.\n\nIt's the handoff.\n\nWhen should the intelligent system stop?\n\nWhen should a person take over?\n\nAnd just as importantly:\n\nWhat information should follow the work when that handoff happens?\n\nImagine a customer contacts a business with a routine request.\n\nThe system recognizes the request.\n\nIt collects the necessary information.\n\nIt performs the predictable part of the process.\n\nEverything is working exactly as designed.\n\nThen something changes.\n\nThe customer's situation doesn't fit the normal process.\n\nA decision requires judgment.\n\nThe request becomes more complex.\n\nPersonal attention becomes important.\n\nNow the quality of the automation depends on what happens next.\n\nA poorly designed system may keep trying to automate something that shouldn't be automated.\n\nOr it may simply stop and leave someone to figure out what happened.\n\nA thoughtfully designed system should know:\n\nThis is where my responsibility ends.\n\nThis is where a person should become involved.\n\nAnd here's the context that person needs to continue the work.\n\nThat's a very different design philosophy.\n\nI don't think automation should be measured only by how long technology can keep a process away from a person.\n\nSometimes the best automation recognizes exactly when a person should enter the process.\n\nThat's why the handoff deserves to be designed intentionally.\n\nWhat triggers it?\n\nWho receives it?\n\nWhat information follows it?\n\nWhat has already happened?\n\nWhat still needs to happen?\n\nAnd after the person handles the exception, should the process return to the intelligent system?\n\nSystem -> Person.\n\nPerson -> System.\n\nPredictable -> Automated.\n\nExceptional -> Human judgment.\n\nThe goal isn't to keep people out of the process.\n\nIt's to involve people at the right point in the process.\n\nIntelligent systems handle the predictable.\n\nPeople handle the exceptional.\n\nBut the operating model only works when we design the bridge between the two.\n\n#BusinessAutomation #BusinessSystems #BusinessOperations #ArtificialIntelligence #CustomerExperience",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-015.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-015.png",
+      "altText": "STELLAR Business Automation Series, Volume 2, Post 015: The Handoff May Be the Most Important Part of Automation. It's to involve people at the right point in the process."
+    }
   }
 ];
