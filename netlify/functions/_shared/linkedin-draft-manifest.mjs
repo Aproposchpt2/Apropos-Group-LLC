@@ -203,5 +203,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-018.png",
       "altText": "STELLAR Business Automation Series, Volume 2, Post 018: The Exception Is Where Your Automation Design Gets Tested. It needs to know the boundaries of the responsibility it has been given."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-019",
+    "preferredDate": "2027-01-22",
+    "text": "I've been thinking about something businesses should probably consider before adding another AI tool:\n\nWill this solve a business problem, or will it become another business silo?\n\nMany businesses already have information spread across different places.\n\nThe website.\n\nEmail.\n\nForms.\n\nCustomer records.\n\nSales systems.\n\nSupport systems.\n\nSpreadsheets.\n\nInternal applications.\n\nAnd sometimes the employee becomes the integration.\n\nSomeone reads the email.\n\nThen enters the information somewhere else.\n\nSomeone checks one system.\n\nThen updates another.\n\nSomeone receives a request.\n\nThen manually determines where it needs to go.\n\nThe systems may all work.\n\nBut the responsibility still depends on a person connecting them.\n\nNow add AI.\n\nIf that AI tool becomes another place where someone has to copy information, check activity or move work manually, I'm not sure we've solved the larger operating problem.\n\nWe may have simply added another silo.\n\nThat's why I've become much more interested in designing around the business responsibility rather than the individual tool.\n\nStart with the work.\n\nWhat needs to happen from beginning to end?\n\nWhat information does the responsibility require?\n\nWhere does that information already exist?\n\nWhich systems need to participate?\n\nWhat should happen automatically?\n\nWhere should a person become involved?\n\nWhere should the result be recorded?\n\nWhat happens next?\n\nNow technology has a different job.\n\nInstead of becoming another destination for work, it becomes part of how the responsibility moves through the business.\n\nThat's an important distinction.\n\nThe goal isn't:\n\nAI + CRM + email + forms + spreadsheets + people.\n\nThe goal is:\n\nA connected operating model where each component has a clear responsibility.\n\nSometimes the smartest thing an intelligent system can do isn't generate something new.\n\nIt's make sure the right information reaches the right place at the right point in the process.\n\nDon't just add AI to your technology stack.\n\nAsk whether AI actually belongs in your operating system.\n\n#BusinessSystems #BusinessAutomation #BusinessOperations #ArtificialIntelligence #DigitalTransformation",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-019.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-019.png",
+      "altText": "STELLAR Business Automation Series, Volume 2, Post 019: Your AI Shouldn't Become Another Business Silo. Don't just add AI to your technology stack. Ask whether AI actually belongs in your operating system."
+    }
   }
 ];
