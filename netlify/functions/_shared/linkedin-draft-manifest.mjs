@@ -225,5 +225,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-020.png",
       "altText": "STELLAR Business Automation Series, Volume 2, Post 020: One Customer Shouldn't Become Five Different Records. The customer experiences one business."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-021",
+    "preferredDate": "2027-01-27",
+    "text": "What should an intelligent business system actually know?\n\nMy answer isn't:\n\n\"Everything.\"\n\nI think that's the wrong goal.\n\nThe better question is:\n\n\"What information does the system need to perform its responsibility?\"\n\nImagine an intelligent system handling a customer request.\n\nThe system may need to know:\n\nWho is making the request?\n\nWhat does the customer need?\n\nWhat information has already been provided?\n\nWhat has already happened?\n\nWhat is the current status?\n\nWhat business rules apply?\n\nWhat action should happen next?\n\nHas something occurred that requires a person?\n\nThat's useful context.\n\nBut notice what we're doing.\n\nWe're starting with the responsibility.\n\nThen determining what information is necessary to perform it.\n\nNot the other way around.\n\nI think that's important.\n\nBusinesses can collect enormous amounts of information.\n\nBut more information doesn't automatically create a better operating system.\n\nThe information has to be relevant to the responsibility.\n\nIt has to be available at the right point in the process.\n\nIt has to help the system understand what should happen next.\n\nAnd access should be appropriate to the role the system is performing.\n\nThat's a very different objective from:\n\n\"Connect the AI to everything.\"\n\nInstead:\n\nUnderstand the responsibility.\n\nIdentify the required context.\n\nProvide the appropriate information.\n\nPerform the work.\n\nPreserve what matters for the next step.\n\nEscalate when necessary.\n\nThat's how I increasingly think about intelligent business systems.\n\nNot as technology that knows everything about the business.\n\nBut as technology that knows what it needs to know to perform a clearly defined responsibility.\n\nThe goal isn't maximum data.\n\nThe goal is useful context.\n\nBecause an intelligent system doesn't become more valuable simply because it can access more information.\n\nIt becomes more valuable when it can use the right information to help the business operate better.\n\n#BusinessSystems #BusinessAutomation #BusinessOperations #ArtificialIntelligence #DataStrategy",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-021.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-021.png",
+      "altText": "STELLAR Business Automation Series, Volume 2, Post 021: What Should Your Intelligent Business System Actually Know? The goal isn't maximum data. The goal is useful context."
+    }
   }
 ];
