@@ -148,5 +148,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-013.png",
       "altText": "STELLAR Business Automation Series, Volume 2, Post 013: Stop Automating Tasks. Start Designing Business Functions. The task isn't the business outcome. The function is."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-014",
+    "preferredDate": "2027-01-11",
+    "text": "Your business already has an operating system.\n\nYou may just not call it one.\n\nThink about what happens every day.\n\nA customer contacts you.\n\nA lead enters the business.\n\nSomeone needs information.\n\nA request gets assigned.\n\nAn employee makes a decision.\n\nSomething gets approved.\n\nA customer receives an update.\n\nA problem gets escalated.\n\nA process moves from one person to another.\n\nBehind all of that are rules.\n\nResponsibilities.\n\nInformation.\n\nDecisions.\n\nHandoffs.\n\nPeople.\n\nTechnology.\n\nAnd exceptions.\n\nTogether, those things determine how the business actually operates.\n\nThe interesting question is:\n\nWas that operating model intentionally designed?\n\nOr did it gradually develop over time?\n\nA spreadsheet was added because someone needed to track something.\n\nAn inbox became part of a process.\n\nAnother software application was added.\n\nSomeone created a manual workaround.\n\nA person became responsible for connecting two systems that don't communicate.\n\nAnother employee learned that certain requests need to be handled differently.\n\nEventually, all of those pieces become:\n\n\"This is how we do it.\"\n\nThat's an operating system.\n\nIt just may not be a deliberately designed one.\n\nAnd I think that's where intelligent business systems become much more interesting than simply adding AI tools.\n\nBefore adding another piece of technology, step back and look at the business itself.\n\nHow does work enter the organization?\n\nWhere does information go?\n\nWho makes decisions?\n\nWhat happens next?\n\nWhich responsibilities are predictable?\n\nWhere are the handoffs?\n\nWhere do things slow down?\n\nWhat happens when something doesn't follow the normal process?\n\nThen ask:\n\nIf we were designing this operating model today, would we design it the same way?\n\nThat's a powerful question.\n\nBecause sometimes the biggest automation opportunity isn't replacing a task.\n\nIt's redesigning how the pieces of the business work together.\n\nYour business already has an operating system.\n\nThe opportunity is to make it intentional.\n\n#BusinessSystems #BusinessAutomation #BusinessOperations #ArtificialIntelligence #BusinessStrategy",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-014.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-014.png",
+      "altText": "STELLAR Business Automation Series, Volume 2, Post 014: Your Business Already Has an Operating System. The opportunity is to make it intentional."
+    }
   }
 ];
