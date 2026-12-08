@@ -1,5 +1,5 @@
-import { DRAFTS } from "./_shared/linkedin-draft-manifest.mjs";
-import { linkedinStore, listQueue, saveQueuedPost } from "./_shared/linkedin-automation.mjs";
+import { DRAFTS, QUEUE_RESET } from "./_shared/linkedin-draft-manifest.mjs";
+import { deleteQueuedPost, linkedinStore, listQueue, saveQueuedPost } from "./_shared/linkedin-automation.mjs";
 
 function pacificEleven(dateText) {
   const noonUtc = new Date(`${dateText}T12:00:00Z`);
@@ -18,10 +18,25 @@ function dayPlus(dateText, days) {
   return date.toISOString().slice(0, 10);
 }
 
-export async function importDrafts(drafts = DRAFTS, existing = null, save = saveQueuedPost, ledger = null) {
-  const posts = existing ?? await listQueue();
-  const currentTime = new Date();
+// One-time queue replacement: drops unpublished posts that are not in the current manifest.
+export async function resetQueue(posts, drafts, store, remove = deleteQueuedPost, resetKey = QUEUE_RESET) {
+  if (!resetKey || await store.get(resetKey)) return posts;
+  const keep = new Set(drafts.map((d) => d.key));
+  const removed = [];
+  for (const post of posts) {
+    if (post.status === "published" || (post.importKey && keep.has(post.importKey))) continue;
+    await remove(post.id);
+    removed.push(post.id);
+  }
+  await store.set(resetKey, JSON.stringify({ removed: removed.length, at: new Date().toISOString() }));
+  console.log(`LinkedIn queue reset: ${removed.length} unpublished posts removed`);
+  return posts.filter((p) => !removed.includes(p.id));
+}
+
+export async function importDrafts(drafts = DRAFTS, existing = null, save = saveQueuedPost, ledger = null, remove = deleteQueuedPost) {
   const store = ledger ?? linkedinStore();
+  const posts = await resetQueue(existing ?? await listQueue(), drafts, store, remove);
+  const currentTime = new Date();
   const occupied = new Set(posts.filter((p) => p.status !== "published").map((p) => p.scheduledFor));
   const seen = new Set(posts.map((p) => p.text));
   const keys = new Set(posts.map((p) => p.importKey).filter(Boolean));
