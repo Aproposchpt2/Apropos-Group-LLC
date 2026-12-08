@@ -313,5 +313,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-028.png",
       "altText": "STELLAR Business Automation Series, Volume 3, Post 028: What Is an Hour of Employee Capacity Worth to Your Business? Cost matters. But so does allocation."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-029",
+    "preferredDate": "2027-02-15",
+    "text": "Saving time isn't the same as creating value.\n\nI think that's an important distinction in business automation.\n\nImagine an intelligent system takes over a predictable process that previously required ten employee hours each week.\n\nTen hours became available.\n\nThat's useful.\n\nBut what actually changed in the business?\n\nIf those ten hours simply disappear into another collection of repetitive administrative tasks, the business may have saved time without fundamentally changing very much.\n\nSo I think there's a second question we need to ask:\n\nWhat are we going to do with the capacity we create?\n\nMaybe those hours allow employees to spend more time with customers.\n\nMaybe salespeople can have more conversations with prospects.\n\nMaybe managers can spend more time solving problems instead of maintaining processes.\n\nMaybe a team can handle additional workload without immediately adding another operating constraint.\n\nMaybe employees can finally address work that has been competing unsuccessfully for their attention.\n\nMaybe the business simply gets breathing room.\n\nThose are very different outcomes.\n\nAnd that's why I don't think:\n\n\"Hours saved\"\n\nshould automatically become:\n\n\"Value created.\"\n\nThe connection has to be understood.\n\nTIME SAVED\n\n-> CAPACITY CREATED\n\n-> CAPACITY REALLOCATED\n\n-> BUSINESS OUTCOME\n\nIt's that middle step that matters.\n\nWhere does the capacity go?\n\nIf we don't answer that question, we may be measuring automation activity instead of business improvement.\n\nThis is also why I don't think automation ROI should be calculated from time savings alone.\n\nThe better question is:\n\nWhat changed because that time became available?\n\nDid the business improve coverage?\n\nIncrease useful capacity?\n\nGive customers more attention?\n\nRemove an operating bottleneck?\n\nReduce an actual cost?\n\nAllow people to spend more time where judgment and relationships matter?\n\nOr did we simply create ten available hours?\n\nThere's nothing wrong with saving time.\n\nBut time saved isn't automatically value created.\n\nThe business creates the value by deciding what happens next.\n\n#BusinessAutomation #Productivity #BusinessOperations #ROI #BusinessStrategy",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-029.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-029.png",
+      "altText": "STELLAR Business Automation Series, Volume 3, Post 029: Automation Doesn't Create Value Just Because It Saves Time. The business creates the value by deciding what happens next."
+    }
   }
 ];
