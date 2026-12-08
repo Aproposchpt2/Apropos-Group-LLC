@@ -390,5 +390,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-035.png",
       "altText": "STELLAR Business Automation Series, Volume 3, Post 035: Sometimes the Right Decision Is Not to Automate. Technology should earn its place in the operating model."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-036",
+    "preferredDate": "2027-03-03",
+    "text": "I think businesses should build the business case before making the technology decision.\n\nNot the other way around.\n\nIt's easy to start with:\n\n\"We need AI.\"\n\nThen go searching for somewhere to use it.\n\nI'd reverse that process.\n\nStart with the business responsibility.\n\nWhat does the business need performed?\n\nThen understand how that responsibility operates today.\n\nWho performs the work?\n\nHow much time does it require?\n\nWhat systems are involved?\n\nWhat does the function cost?\n\nWhere are the bottlenecks?\n\nWhich responsibilities are predictable?\n\nWhere does human judgment matter?\n\nWhat happens when there's an exception?\n\nNow ask what we're actually trying to improve.\n\nCapacity?\n\nCoverage?\n\nOperating cost?\n\nCustomer experience?\n\nConsistency?\n\nResponse time?\n\nEmployee focus?\n\nSomething else?\n\nOnly then would I design the alternative operating model.\n\nWhat should an intelligent system handle?\n\nWhat should remain human?\n\nWhere should the handoff occur?\n\nWhat information does the system need?\n\nWhat would implementation require?\n\nWhat would the new operating model cost?\n\nWhat operational outcomes could change?\n\nNow we can compare:\n\nCURRENT OPERATING MODEL\n\nversus\n\nINTELLIGENT OPERATING MODEL\n\nAnd ask the question that matters:\n\nDoes changing the way this function operates make business sense?\n\nMaybe the answer is yes.\n\nMaybe the answer is no.\n\nMaybe the answer is:\n\nNot yet.\n\nAll three can be good business decisions.\n\nThat's the larger idea I've been exploring throughout this series.\n\nAutomation shouldn't begin with technology.\n\nIt should begin with the business.\n\nUNDERSTAND THE RESPONSIBILITY\n\n-> UNDERSTAND THE CURRENT MODEL\n\n-> IDENTIFY THE PREDICTABLE WORK\n\n-> DEFINE THE HUMAN ROLE\n\n-> ESTABLISH THE CURRENT ECONOMICS\n\n-> DESIGN THE ALTERNATIVE MODEL\n\n-> COMPARE THE ECONOMICS\n\n-> DEFINE THE BUSINESS OUTCOME\n\n-> THEN CHOOSE THE TECHNOLOGY\n\nDon't buy the technology and then search for the business case.\n\nBuild the business case.\n\nThen design the system.\n\nBecause the objective isn't to put more AI into the business.\n\nThe objective is to build a better business operating model.\n\n#BusinessAutomation #BusinessStrategy #BusinessOperations #ROI #ArtificialIntelligence",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-036.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-036.png",
+      "altText": "STELLAR Business Automation Series, Volume 3, Post 036: The Business Case Should Come Before the Technology Decision. Build the business case. Then design the system."
+    }
   }
 ];
