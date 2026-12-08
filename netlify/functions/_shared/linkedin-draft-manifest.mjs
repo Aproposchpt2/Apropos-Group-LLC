@@ -38,5 +38,27 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-003.png",
       "altText": "STELLAR Business Automation Series, Article 003: From AI Tools to Intelligent Business Systems. The technology matters. But the business should come first."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-004",
+    "preferredDate": "2026-12-14",
+    "text": "I've been thinking about how businesses measure the cost of repetitive work.\n\nUsually, we see the obvious cost:\n\nAn employee spends time doing the work.\n\nBut I think there's another cost that's much easier to overlook.\n\nWhat else could that employee have been doing?\n\nConsider the routine work happening every day in a business.\n\nEntering information.\n\nAnswering the same questions.\n\nRouting requests.\n\nUpdating records.\n\nSending routine notifications.\n\nFollowing up.\n\nChecking statuses.\n\nMoving information from one place to another.\n\nNone of those responsibilities necessarily looks significant on its own.\n\nBut repeat them every day, across multiple employees, and they become part of how the business uses its available capacity.\n\nThat's why I don't think the cost of a repetitive process should be measured only in dollars.\n\nIt should also be measured in attention.\n\nWhat work isn't getting enough attention because people are busy maintaining predictable processes?\n\nWhat customer needs more personal attention?\n\nWhat sales opportunity needs follow-up?\n\nWhat problem needs someone's judgment?\n\nWhat relationship needs to be developed?\n\nThat's where automation becomes a much more interesting business conversation.\n\nThe question isn't simply:\n\n\"Can we automate this task?\"\n\nIt's also:\n\n\"What could our people focus on if they didn't have to keep doing it manually?\"\n\nSometimes the greatest value of automation may not be the task it removes.\n\nIt may be the human capacity it gives back.\n\nWhat repetitive work is consuming capacity in your business today?\n\n#BusinessAutomation #BusinessOperations #Productivity #OperationalEfficiency #Leadership",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-004.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-004.png",
+      "altText": "STELLAR Business Automation Series, Article 004: The Hidden Cost of Repetitive Administrative Work. It may be the human capacity it gives back."
+    }
+  },
+  {
+    "key": "stellar-business-automation-series-005",
+    "preferredDate": "2026-12-16",
+    "text": "What does that recurring business process really cost you?\n\nI don't mean the price of the software you use to manage it.\n\nI mean the cost of getting the work done.\n\nPick one recurring function in your business.\n\nCustomer inquiries.\n\nLead follow-up.\n\nSupport intake.\n\nAppointment coordination.\n\nAdministrative processing.\n\nProperty management communication.\n\nNow look at everything required to keep that function operating.\n\nHow much employee time goes into it?\n\nHow many people touch the process?\n\nHow much management attention does it require?\n\nWhat other operating expenses support it?\n\nHow much of the work follows the same predictable process again and again?\n\nAnd here's the question I find especially interesting:\n\nWhat else could those people be doing with that capacity?\n\nBefore deciding whether automation makes financial sense, I think a business should understand the current operating model.\n\nNot just the technology.\n\nNot just the hourly wage.\n\nThe entire function.\n\nThen you have something meaningful to compare.\n\nCurrent operating model.\n\nVersus:\n\nA thoughtfully designed intelligent operating model.\n\nMaybe the existing process is already the right answer.\n\nMaybe part of it should remain human.\n\nMaybe part of it could be handled differently.\n\nThe point isn't to assume automation saves money.\n\nThe point is to understand the economics well enough to make an informed operating decision.\n\nThat's when automation stops being a technology conversation and becomes a business conversation.\n\nSo pick one recurring function in your organization and ask:\n\nWhat does this process really cost us to operate?\n\nYou might be surprised by how useful the question becomes.\n\n#BusinessAutomation #BusinessOperations #OperationalEfficiency #Productivity #BusinessStrategy",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-005.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-005.png",
+      "altText": "STELLAR Business Automation Series, Article 005: What Does That Business Process Really Cost You? Not just the hourly wage. The entire function."
+    }
   }
 ];
