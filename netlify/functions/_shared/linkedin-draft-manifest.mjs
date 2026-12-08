@@ -214,5 +214,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-019.png",
       "altText": "STELLAR Business Automation Series, Volume 2, Post 019: Your AI Shouldn't Become Another Business Silo. Don't just add AI to your technology stack. Ask whether AI actually belongs in your operating system."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-020",
+    "preferredDate": "2027-01-25",
+    "text": "One customer shouldn't become five different records just because the customer moved through five parts of your business.\n\nThink about the journey.\n\nSomeone visits your website.\n\nThey submit an inquiry.\n\nNow they're a lead.\n\nThey schedule an appointment.\n\nNow they're part of another process.\n\nThey become a customer.\n\nTheir information moves somewhere else.\n\nLater, they contact support.\n\nNow another system creates another interaction.\n\nSame person.\n\nSame business.\n\nBut potentially different pieces of information scattered across different processes.\n\nThat's where I think businesses need to start thinking differently about intelligent systems.\n\nThe responsibility may change.\n\nBut the business context shouldn't disappear every time it does.\n\nWhen a prospect becomes a customer, the business shouldn't have to forget everything it already learned.\n\nWhen a customer needs support, the support process shouldn't necessarily begin as though that person has never interacted with the business before.\n\nWhen work moves between systems, the important context should be able to move with it.\n\nThat doesn't mean every employee or every system should have access to every piece of customer information.\n\nIt means the operating model should intentionally determine:\n\nWhat information is needed?\n\nWhere is it needed?\n\nWhen is it needed?\n\nWhat should be preserved?\n\nWhat should be updated?\n\nAnd which part of the business should have access to it?\n\nThat's a business-system design question.\n\nBecause disconnected customer records don't only create a technology problem.\n\nThey can create a continuity problem.\n\nThe customer experiences one business.\n\nThe operating model should be designed with that in mind.\n\nWebsite inquiry.\n\nLead.\n\nAppointment.\n\nCustomer.\n\nSupport request.\n\nThose may be different stages.\n\nBut they can still belong to one connected business relationship.\n\nThe goal isn't simply to connect every database to every other database.\n\nThe goal is to preserve the right context as the responsibility moves through the business.\n\nThat's what I mean when I talk about designing an intelligent business operating system.\n\nConnect the responsibility.\n\nPreserve the appropriate context.\n\nLet the business operate like one business.\n\n#BusinessSystems #BusinessAutomation #CustomerExperience #BusinessOperations #ArtificialIntelligence",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-020.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-020.png",
+      "altText": "STELLAR Business Automation Series, Volume 2, Post 020: One Customer Shouldn't Become Five Different Records. The customer experiences one business."
+    }
   }
 ];
