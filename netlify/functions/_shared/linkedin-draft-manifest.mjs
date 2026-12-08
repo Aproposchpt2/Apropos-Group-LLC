@@ -379,5 +379,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-034.png",
       "altText": "STELLAR Business Automation Series, Volume 3, Post 034: Lower Operating Cost Does Not Automatically Mean Higher Profit. Operating-cost improvement and profit are related. They are not the same calculation."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-035",
+    "preferredDate": "2027-03-01",
+    "text": "Sometimes the right automation decision is:\n\nDon't automate it.\n\nI think that's important to say.\n\nNot every business process needs an intelligent system.\n\nNot every manual task represents a meaningful automation opportunity.\n\nAnd just because technology can perform something doesn't mean changing the operating model makes business sense.\n\nMaybe the volume is too low.\n\nMaybe the responsibility doesn't consume enough time or capacity to justify changing it.\n\nMaybe the process changes constantly.\n\nMaybe human interaction is the part customers actually value.\n\nMaybe the work depends heavily on judgment.\n\nMaybe implementation would introduce more complexity than it removes.\n\nOr maybe the business doesn't understand the process well enough yet to automate it responsibly.\n\nThose are all reasons to stop and evaluate.\n\nThat's why I don't think the goal should be:\n\nAutomate as much as possible.\n\nThe goal should be:\n\nBuild the best operating model for the business.\n\nSometimes that includes intelligent systems.\n\nSometimes it means keeping people exactly where they are.\n\nAnd sometimes it means fixing the underlying process before deciding whether technology belongs in it at all.\n\nI think the economics matter here too.\n\nWhat does the current function cost?\n\nWhat would the alternative model cost?\n\nWhat capacity would actually change?\n\nWhat business outcome would improve?\n\nWhat new risks or operating requirements would be introduced?\n\nIf the answers don't support the change, don't force the business case.\n\nThat's not a failure of automation.\n\nThat's good business judgment.\n\nTechnology should earn its place in the operating model.\n\nThe business shouldn't have to reorganize itself just to justify using the technology.\n\nSo before asking:\n\n\"Can we automate this?\"\n\nI'd add another question:\n\n\"Should we?\"\n\nSometimes the most intelligent system decision is knowing when not to build one.\n\n#BusinessAutomation #BusinessStrategy #BusinessOperations #ROI #ArtificialIntelligence",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-035.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-035.png",
+      "altText": "STELLAR Business Automation Series, Volume 3, Post 035: Sometimes the Right Decision Is Not to Automate. Technology should earn its place in the operating model."
+    }
   }
 ];
