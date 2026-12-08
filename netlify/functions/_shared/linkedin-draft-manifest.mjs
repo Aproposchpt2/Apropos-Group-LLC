@@ -192,5 +192,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-017.png",
       "altText": "STELLAR Business Automation Series, Volume 2, Post 017: A Business Process Is More Than a Workflow. Because businesses don't operate like perfect flowcharts."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-018",
+    "preferredDate": "2027-01-20",
+    "text": "It's easy to design automation for the expected path.\n\nA happens.\n\nThe system does B.\n\nThen C happens.\n\nProcess complete.\n\nBut businesses don't always operate on the expected path.\n\nA customer provides the wrong information.\n\nA prospect asks for something outside the normal process.\n\nA request can't be categorized.\n\nAn approval doesn't happen.\n\nA system doesn't have enough information to continue.\n\nTwo business rules conflict.\n\nSomething requires judgment.\n\nThat's where I think automation design really gets tested.\n\nThe question isn't only:\n\n\"What should the system do when everything goes right?\"\n\nIt's also:\n\n\"What should happen when the system doesn't know what to do?\"\n\nThat exception should be part of the design from the beginning.\n\nCan the system recognize that the normal process no longer applies?\n\nCan it preserve what has already happened?\n\nCan it identify why the process stopped?\n\nCan it route the responsibility to the appropriate person?\n\nCan it provide that person with the context already collected?\n\nAnd after the exception is resolved, can the process continue without starting over?\n\nThat's a much more realistic operating model.\n\nI don't think a well-designed intelligent system has to know how to handle every possible situation.\n\nIt needs to know the boundaries of the responsibility it has been given.\n\nAnd it needs a deliberate path for what happens outside those boundaries.\n\nThat's where people become essential.\n\nNot because the system failed.\n\nBecause the operating model was designed to recognize that some situations belong to human judgment.\n\nPredictable work -> intelligent system.\n\nException -> appropriate human involvement.\n\nResolution -> continue the operating process.\n\nTo me, that's stronger than pretending every business situation can or should be automated.\n\nThe exception isn't necessarily a weakness in the automation.\n\nThe exception is where good automation design proves that it understands its limits.\n\n#BusinessAutomation #BusinessSystems #BusinessOperations #ProcessDesign #ArtificialIntelligence",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-018.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-018.png",
+      "altText": "STELLAR Business Automation Series, Volume 2, Post 018: The Exception Is Where Your Automation Design Gets Tested. It needs to know the boundaries of the responsibility it has been given."
+    }
   }
 ];
