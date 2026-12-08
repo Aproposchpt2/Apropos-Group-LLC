@@ -45,6 +45,21 @@ export async function importDrafts(drafts = DRAFTS, existing = null, save = save
     if (!draft.key || !draft.preferredDate || !draft.text?.trim() || draft.text.length > 3000) throw new Error("Invalid draft manifest entry");
     if (draft.media && (draft.media.type !== "image" || !draft.media.url || !draft.media.previewUrl)) throw new Error("Invalid draft media entry");
     const ledgerKey = `imported/${draft.key}`;
+    const current = posts.find((p) => p.importKey === draft.key);
+    if (current) {
+      // Keep an unapproved draft in step with the manifest (graphic and date); approved drafts are never changed.
+      if (current.status === "draft" && !current.approvedAt) {
+        const media = draft.media ?? null;
+        const wanted = pacificEleven(draft.preferredDate);
+        const move = wanted !== current.scheduledFor && new Date(wanted) > currentTime && !occupied.has(wanted);
+        const restyle = JSON.stringify(current.media ?? null) !== JSON.stringify(media);
+        if (move || restyle) {
+          if (move) { occupied.delete(current.scheduledFor); occupied.add(wanted); }
+          await save({ ...current, media, scheduledFor: move ? wanted : current.scheduledFor, updatedAt: new Date().toISOString() });
+        }
+      }
+      continue;
+    }
     if (keys.has(draft.key) || await store.get(ledgerKey)) continue;
     if (seen.has(draft.text)) {
       await store.set(ledgerKey, "already-present");
