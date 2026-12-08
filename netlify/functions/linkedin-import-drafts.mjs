@@ -45,6 +45,15 @@ export async function importDrafts(drafts = DRAFTS, existing = null, save = save
     if (!draft.key || !draft.preferredDate || !draft.text?.trim() || draft.text.length > 3000) throw new Error("Invalid draft manifest entry");
     if (draft.media && (draft.media.type !== "image" || !draft.media.url || !draft.media.previewUrl)) throw new Error("Invalid draft media entry");
     const ledgerKey = `imported/${draft.key}`;
+    const current = posts.find((p) => p.importKey === draft.key);
+    if (current) {
+      // Attach a graphic added to the manifest later, but only while the draft is still unapproved.
+      const media = draft.media ?? null;
+      if (current.status === "draft" && !current.approvedAt && JSON.stringify(current.media ?? null) !== JSON.stringify(media)) {
+        await save({ ...current, media, updatedAt: new Date().toISOString() });
+      }
+      continue;
+    }
     if (keys.has(draft.key) || await store.get(ledgerKey)) continue;
     if (seen.has(draft.text)) {
       await store.set(ledgerKey, "already-present");
