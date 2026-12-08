@@ -247,5 +247,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-022.png",
       "altText": "STELLAR Business Automation Series, Volume 2, Post 022: 24/7 Coverage Doesn't Have to Mean 24/7 Staffing. That's why extended coverage has to be designed, not assumed."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-023",
+    "preferredDate": "2027-02-01",
+    "text": "I'm not sure the best way to measure business automation is by counting how many tasks we automated.\n\n\"We automated 20 tasks.\"\n\nOkay.\n\nBut did the business actually operate better?\n\nThat's the question I care about.\n\nBecause an automated task isn't necessarily a business outcome.\n\nI'd rather look at what changed in the operating model.\n\nDid employees gain capacity?\n\nDid customers get better coverage?\n\nDid routine work move through the business more consistently?\n\nDid the business reduce unnecessary manual handoffs?\n\nDid people gain more time for judgment, relationships and problem-solving?\n\nDid the process become easier to understand and manage?\n\nDid the cost of performing the function change?\n\nDid the business become better equipped to handle growth?\n\nThose questions tell me much more than:\n\n\"How many things did we automate?\"\n\nImagine automating ten small activities that barely affect the business.\n\nNow compare that with redesigning one recurring business function that consumes significant employee time and attention.\n\nThe second may involve fewer automations.\n\nBut it may create considerably more operational value.\n\nThat's why I think businesses should be careful about measuring automation activity instead of business outcomes.\n\nAutomation isn't the outcome.\n\nIt's part of the operating model.\n\nThe outcome might be:\n\nMore capacity.\n\nBetter coverage.\n\nGreater consistency.\n\nFaster movement of routine work.\n\nBetter use of employee attention.\n\nA different operating cost.\n\nA better customer experience.\n\nOr simply a business function that operates more effectively than it did before.\n\nThe right outcome will depend on the business.\n\nBut that's exactly the point.\n\nDon't begin by asking:\n\n\"How much can we automate?\"\n\nAsk:\n\n\"What are we trying to improve?\"\n\nThen measure whether the operating model actually improved it.\n\nBecause the number of automated tasks isn't the business outcome.\n\nThe business outcome is the business outcome.\n\n#BusinessAutomation #BusinessOperations #BusinessStrategy #Productivity #ArtificialIntelligence",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-023.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-023.png",
+      "altText": "STELLAR Business Automation Series, Volume 2, Post 023: Don't Measure Automation by How Much Work It Removes. Automation isn't the outcome. It's part of the operating model."
+    }
   }
 ];
