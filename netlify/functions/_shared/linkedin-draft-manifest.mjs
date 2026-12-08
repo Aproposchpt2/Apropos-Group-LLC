@@ -357,5 +357,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-032.png",
       "altText": "STELLAR Business Automation Series, Volume 3, Post 032: The Cheapest Automation Isn't Necessarily the Best Business Decision. Evaluate operating value. Not simply software price."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-033",
+    "preferredDate": "2027-02-24",
+    "text": "How should a business think about automation ROI?\n\nI don't think the conversation should begin with:\n\n\"How much money will AI save us?\"\n\nI'd start somewhere else.\n\nWhat business responsibility are we trying to improve?\n\nThen establish the current operating model.\n\nWhat does the function require today?\n\nEmployee time.\n\nManagement involvement.\n\nSoftware.\n\nOutside services.\n\nOther operating costs.\n\nCurrent capacity.\n\nCurrent coverage.\n\nNow design the alternative operating model.\n\nWhat work could an intelligent system responsibly handle?\n\nWhat work should remain human?\n\nWhat technology would be required?\n\nWhat would implementation involve?\n\nWhat would the ongoing system cost?\n\nWhat human labor would remain?\n\nWhat other operating expenses would continue?\n\nNow we can compare:\n\nCURRENT OPERATING MODEL\n\nversus\n\nINTELLIGENT OPERATING MODEL\n\nBut I still wouldn't stop there.\n\nBecause a cost difference isn't the entire business case.\n\nAsk what changes operationally.\n\nDoes employee capacity change?\n\nDoes coverage change?\n\nDoes the customer experience change?\n\nDoes routine work move more consistently?\n\nDoes the business gain additional ability to handle volume?\n\nAre people able to spend more time where judgment and relationships matter?\n\nAnd then ask:\n\nWhat business outcome are we actually trying to improve?\n\nThat's the part I think gets missed.\n\nROI shouldn't be a number we manufacture to justify buying technology.\n\nIt should help us determine whether changing the operating model actually makes business sense.\n\nSometimes the economics may be compelling.\n\nSometimes the operational benefits may matter even when the direct cost difference is modest.\n\nSometimes the numbers may tell us not to automate.\n\nAll three are valid outcomes.\n\nThe analysis should help us make the decision.\n\nNot predetermine it.\n\nSo my automation ROI framework is becoming:\n\nUNDERSTAND THE RESPONSIBILITY\n\n-> ESTABLISH THE CURRENT MODEL\n\n-> DESIGN THE ALTERNATIVE MODEL\n\n-> COMPARE THE FULL COSTS\n\n-> EVALUATE CAPACITY AND COVERAGE\n\n-> DEFINE THE BUSINESS OUTCOME\n\n-> THEN DECIDE\n\nThat's much more useful to me than asking:\n\n\"What's the ROI of AI?\"\n\nBecause AI doesn't have an ROI by itself.\n\nThe business decision does.\n\n#BusinessAutomation #ROI #BusinessOperations #BusinessStrategy #Profitability",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-033.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-033.png",
+      "altText": "STELLAR Business Automation Series, Volume 3, Post 033: How Should a Business Think About Automation ROI? Because AI doesn't have an ROI by itself. The business decision does."
+    }
   }
 ];
