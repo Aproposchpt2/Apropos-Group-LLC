@@ -368,5 +368,16 @@ export const DRAFTS = [
       "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-033.png",
       "altText": "STELLAR Business Automation Series, Volume 3, Post 033: How Should a Business Think About Automation ROI? Because AI doesn't have an ROI by itself. The business decision does."
     }
+  },
+  {
+    "key": "stellar-business-automation-series-034",
+    "preferredDate": "2027-02-26",
+    "text": "Lower operating cost does not automatically mean higher profit.\n\nI think that's an important distinction when we talk about the economics of business automation.\n\nImagine a recurring business function costs less to operate after the operating model is redesigned.\n\nThat's meaningful.\n\nBut what happens to the difference?\n\nMaybe the business retains it.\n\nMaybe it gets reinvested.\n\nMaybe the business uses it to expand capacity somewhere else.\n\nMaybe it supports better customer coverage.\n\nMaybe another operating expense increases.\n\nMaybe the business uses the available capacity to support growth.\n\nThose are different outcomes.\n\nThat's why I'm careful about moving directly from:\n\nLOWER OPERATING COST\n\nto:\n\nHIGHER PROFIT\n\nThere's another step in between.\n\nFirst understand whether the operating model actually changed the cost of performing the function.\n\nThen understand what the business does with that difference.\n\nThe same applies to employee capacity.\n\nIf an intelligent system takes over appropriate predictable work and creates additional employee capacity, that capacity doesn't automatically become profit either.\n\nThe business still has to decide how to use it.\n\nMaybe people spend more time with customers.\n\nMaybe sales receives more attention.\n\nMaybe the organization handles additional volume.\n\nMaybe employees concentrate on work that had previously been delayed.\n\nThat may create business value.\n\nBut we shouldn't pretend every operational improvement immediately appears as profit.\n\nI think automation economics should be more disciplined than that.\n\nCURRENT OPERATING COST\n\nminus\n\nINTELLIGENT OPERATING MODEL COST\n\nmay reveal an operating-cost difference.\n\nThat's useful information.\n\nThen ask:\n\nWhat does that difference mean for this business?\n\nCould it improve operating margin?\n\nCould it fund something else?\n\nCould it support growth?\n\nCould it improve capacity or coverage instead?\n\nThose are business decisions.\n\nAnd that's the point.\n\nAutomation can change the economics of how work gets done.\n\nBut the business determines what happens with that opportunity.\n\nOperating-cost improvement and profit are related.\n\nThey are not the same calculation.\n\n#BusinessAutomation #Profitability #OperatingCosts #BusinessOperations #BusinessStrategy",
+    "media": {
+      "type": "image",
+      "url": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-034.png",
+      "previewUrl": "https://aproposgroupllc.com/linkedin-assets/business-automation-series/article-034.png",
+      "altText": "STELLAR Business Automation Series, Volume 3, Post 034: Lower Operating Cost Does Not Automatically Mean Higher Profit. Operating-cost improvement and profit are related. They are not the same calculation."
+    }
   }
 ];
