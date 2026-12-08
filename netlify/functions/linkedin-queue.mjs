@@ -14,11 +14,24 @@ export default async (request) => {
 
   if (request.method === "GET") {
     await ensureStarterQueue();
-    return json({ posts: await listQueue(), cadence: "Every other day", localTime: "11:00 AM Pacific", approvalRequired: true });
+    return json({ posts: await listQueue(), cadence: "Monday / Wednesday / Friday", localTime: "11:00 AM Pacific", approvalRequired: true });
   }
 
   let body;
   try { body = await request.json(); } catch { return json({ error: "invalid_json", message: "The request body must be valid JSON." }, 400); }
+
+  // One-time bulk approval: approves every unpublished draft still scheduled in the future.
+  // Published history and already-approved posts are left untouched.
+  if (request.method === "POST" && body?.action === "approve_all") {
+    const now = new Date();
+    const stamp = now.toISOString();
+    const drafts = (await listQueue()).filter((p) => p.status === "draft" && new Date(p.scheduledFor) > now);
+    for (const draft of drafts) {
+      await saveQueuedPost({ ...draft, status: "approved", approvedAt: stamp, lastError: null, updatedAt: stamp });
+    }
+    return json({ approved: drafts.length });
+  }
+
   const id = String(body?.id || "").trim();
   if (!id) return json({ error: "missing_id", message: "A queue item ID is required." }, 400);
   const post = await getQueuedPost(id);
